@@ -8565,3 +8565,176 @@ body,
         gap: 10px !important;
     }
 }
+
+/* ==========================================
+   ARTELLIER - SIGNATURE LUXURY NAVBAR
+========================================== */
+
+/* PREMIUM BLACK BACKGROUND */
+
+.navbar {
+    background: linear-gradient(
+        180deg,
+        #080808 0%,
+        #030303 100%
+    ) !important;
+
+    border-bottom: 1px solid rgba(212,175,87,.48) !important;
+
+    box-shadow:
+        0 5px 25px rgba(0,0,0,.45),
+        0 1px 10px rgba(212,175,87,.07) !important;
+}
+
+/* LOGO */
+
+.navbar .navbar-logo .logo-link {
+    font-family: "Playfair Display", Georgia, serif !important;
+    font-size: 32px !important;
+    font-weight: 500 !important;
+    letter-spacing: 3.2px !important;
+
+    color: #d9b85c !important;
+
+    text-shadow: 0 2px 12px rgba(212,175,87,.12) !important;
+
+    transition: color .3s ease !important;
+}
+
+.navbar .navbar-logo .logo-link:hover {
+    color: #f3d98e !important;
+}
+
+/* NAVIGATION LINKS */
+
+.navbar .navbar-menu .nav-btn,
+.navbar .navbar-menu .nav-link-btn,
+.navbar .navbar-menu .special-link {
+    position: relative !important;
+
+    font-family: "Playfair Display", Georgia, serif !important;
+    font-size: 16px !important;
+    font-weight: 500 !important;
+    letter-spacing: .45px !important;
+
+    color: #eee9df !important;
+
+    transition: color .3s ease !important;
+}
+
+/* ELEGANT GOLD HOVER */
+
+.navbar .navbar-menu .nav-btn:hover,
+.navbar .navbar-menu .nav-link-btn:hover {
+    color: #e0c16e !important;
+}
+
+/* COLLECTION HIGHLIGHT */
+
+.navbar .navbar-menu .special-link {
+    color: #d9b85c !important;
+    font-weight: 600 !important;
+}
+
+/* PREMIUM GOLD UNDERLINE */
+
+.navbar .navbar-menu .nav-btn,
+.navbar .navbar-menu .nav-link-btn,
+.navbar .navbar-menu .special-link {
+    position: relative !important;
+}
+
+.navbar .navbar-menu .nav-btn::after,
+.navbar .navbar-menu .nav-link-btn::after,
+.navbar .navbar-menu .special-link::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: 3px;
+
+    width: 0;
+    height: 1px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #d4af57,
+        transparent
+    );
+
+    transform: translateX(-50%);
+    transition: width .3s ease;
+}
+
+.navbar .navbar-menu .nav-btn:hover::after,
+.navbar .navbar-menu .nav-link-btn:hover::after,
+.navbar .navbar-menu .special-link:hover::after {
+    width: 100%;
+}
+
+/* ADMIN GREETING */
+
+.navbar .navbar-auth .premium-user-name {
+    font-size: 15px !important;
+    font-weight: 400 !important;
+    letter-spacing: .4px !important;
+    color: #d9bc72 !important;
+    white-space: nowrap !important;
+}
+
+/* ADMIN TEXT */
+
+.navbar .navbar-auth .admin-btn {
+    color: #e4c574 !important;
+    font-family: "Playfair Display", Georgia, serif !important;
+    font-size: 15px !important;
+    letter-spacing: .6px !important;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    transition: color .3s ease !important;
+}
+
+.navbar .navbar-auth .admin-btn:hover {
+    color: #fff0b5 !important;
+}
+
+/* PROFILE */
+
+.navbar .navbar-auth .cl-avatarBox {
+    width: 35px !important;
+    height: 35px !important;
+    border: 1px solid rgba(212,175,87,.8) !important;
+    box-shadow: 0 0 10px rgba(212,175,87,.12) !important;
+}
+
+/* RESPONSIVE TABLET */
+
+@media (min-width: 769px) and (max-width: 1100px) {
+
+    .navbar .navbar-logo .logo-link {
+        font-size: 25px !important;
+    }
+
+    .navbar .navbar-menu {
+        gap: 10px !important;
+    }
+
+    .navbar .navbar-menu .nav-btn,
+    .navbar .navbar-menu .nav-link-btn,
+    .navbar .navbar-menu .special-link {
+        font-size: 12px !important;
+    }
+}
+
+/* MOBILE - PRESERVE HAMBURGER */
+
+@media (max-width: 768px) {
+    .navbar .navbar-logo .logo-link {
+        font-size: 24px !important;
+    }
+
+    .navbar .navbar-auth {
+        display: none !important;
+    }
+}
