@@ -8040,3 +8040,60 @@ body,
         display: flex !important;
     }
 }
+
+/* FORCE REMOVE ADMIN BUTTON BOX */
+
+@media (min-width: 769px) {
+
+    .navbar .navbar-auth button.admin-btn,
+    .navbar .navbar-auth .admin-btn {
+        all: unset !important;
+
+        display: inline-flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+
+        width: auto !important;
+        height: auto !important;
+        min-width: 0 !important;
+
+        padding: 5px 0 !important;
+        margin: 0 !important;
+
+        background: transparent !important;
+        border: 0 !important;
+        outline: 0 !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+
+        color: #e2c36e !important;
+        font-family: Georgia, serif !important;
+        font-size: 15px !important;
+        font-weight: 500 !important;
+
+        cursor: pointer !important;
+        white-space: nowrap !important;
+    }
+
+    .navbar .navbar-auth button.admin-btn::before,
+    .navbar .navbar-auth button.admin-btn::after {
+        display: none !important;
+        content: none !important;
+    }
+
+    .navbar .navbar-auth {
+        display: flex !important;
+        flex-direction: row !important;
+        align-items: center !important;
+        flex-wrap: nowrap !important;
+        gap: 17px !important;
+    }
+
+    .navbar .navbar-auth .premium-user-name {
+        white-space: nowrap !important;
+        border: none !important;
+        background: transparent !important;
+        padding: 0 !important;
+    }
+}
+
