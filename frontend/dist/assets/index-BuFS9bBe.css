@@ -12905,3 +12905,76 @@ body,
   }
 }
 
+/* ARTELLIER — DESKTOP NAVBAR SPACING & TYPOGRAPHY */
+
+@media (min-width: 769px) {
+
+  .navbar .navbar-container {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    width: 100% !important;
+    max-width: 1600px !important;
+    padding: 0 4.5% !important;
+    gap: 25px !important;
+    box-sizing: border-box !important;
+  }
+
+  /* LOGO */
+  .navbar .navbar-logo {
+    flex: 0 0 auto !important;
+    margin: 0 !important;
+  }
+
+  .navbar .navbar-logo .logo-link {
+    font-size: 30px !important;
+    letter-spacing: 2.2px !important;
+    white-space: nowrap !important;
+  }
+
+  /* MIDDLE NAVIGATION */
+  .navbar .navbar-menu {
+    flex: 1 1 auto !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 16px !important;
+    margin: 0 25px !important;
+    padding: 0 !important;
+    min-width: 0 !important;
+  }
+
+  .navbar .navbar-menu a,
+  .navbar .navbar-menu button,
+  .navbar .navbar-menu .nav-btn,
+  .navbar .navbar-menu .nav-link-btn,
+  .navbar .navbar-menu .special-link {
+    font-size: 15px !important;
+    letter-spacing: .25px !important;
+    white-space: nowrap !important;
+    flex-shrink: 0 !important;
+  }
+
+  /* RIGHT ADMIN SECTION */
+  .navbar .navbar-auth {
+    flex: 0 0 auto !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 14px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .navbar .navbar-auth .premium-user-name,
+  .navbar .navbar-auth .admin-btn {
+    font-size: 15px !important;
+    white-space: nowrap !important;
+  }
+
+  .navbar .navbar-auth .cl-avatarBox {
+    width: 36px !important;
+    height: 36px !important;
+  }
+}
+
