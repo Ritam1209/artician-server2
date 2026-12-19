@@ -6477,3 +6477,298 @@ body,
     }
 }
 
+
+/* ==========================================
+   ARTELLIER - PREMIUM RESPONSIVE NAVBAR
+========================================== */
+
+@media (min-width: 769px) {
+
+    .navbar {
+        height: 84px !important;
+        min-height: 84px !important;
+        background: #050505 !important;
+        border-bottom: 1px solid rgba(212,175,87,0.35) !important;
+        box-shadow: 0 5px 22px rgba(0,0,0,0.4) !important;
+    }
+
+    .navbar .navbar-container {
+        max-width: 1600px !important;
+        width: 100% !important;
+        height: 84px !important;
+        padding: 0 4% !important;
+        margin: auto !important;
+
+        display: grid !important;
+        grid-template-columns: auto minmax(0,1fr) auto !important;
+        align-items: center !important;
+        column-gap: 30px !important;
+    }
+
+    /* LOGO */
+
+    .navbar .navbar-logo {
+        display: flex !important;
+        align-items: center !important;
+        flex-shrink: 0 !important;
+    }
+
+    .navbar .logo-link {
+        font-family: "Playfair Display", Georgia, serif !important;
+        font-size: 30px !important;
+        font-weight: 500 !important;
+        letter-spacing: 3px !important;
+        color: #d4af57 !important;
+        white-space: nowrap !important;
+        text-decoration: none !important;
+    }
+
+    /* NAVIGATION */
+
+    .navbar .navbar-menu {
+        display: flex !important;
+        flex-direction: row !important;
+        flex-wrap: nowrap !important;
+        justify-content: center !important;
+        align-items: center !important;
+
+        width: 100% !important;
+        min-width: 0 !important;
+        gap: clamp(13px, 1.5vw, 23px) !important;
+
+        margin: 0 !important;
+        padding: 0 !important;
+
+        position: static !important;
+        background: transparent !important;
+        transform: none !important;
+        opacity: 1 !important;
+        visibility: visible !important;
+    }
+
+    .navbar .navbar-menu .nav-btn,
+    .navbar .navbar-menu .nav-link-btn,
+    .navbar .navbar-menu .special-link {
+        display: inline-flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+
+        height: 42px !important;
+        width: auto !important;
+        padding: 0 !important;
+        margin: 0 !important;
+
+        font-family: "Playfair Display", Georgia, serif !important;
+        font-size: 15px !important;
+        font-weight: 500 !important;
+        letter-spacing: 0.3px !important;
+
+        line-height: 1 !important;
+        white-space: nowrap !important;
+        text-decoration: none !important;
+
+        background: transparent !important;
+        border: none !important;
+        color: #eee9df !important;
+
+        transition: color 0.3s ease !important;
+    }
+
+    .navbar .navbar-menu .nav-btn:hover,
+    .navbar .navbar-menu .nav-link-btn:hover,
+    .navbar .navbar-menu .active {
+        color: #d4af57 !important;
+    }
+
+    .navbar .navbar-menu .special-link {
+        color: #d4af57 !important;
+    }
+
+    /* ADMIN AREA */
+
+    .navbar .navbar-auth {
+        display: flex !important;
+        align-items: center !important;
+        justify-content: flex-end !important;
+        flex-direction: row !important;
+
+        gap: 18px !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        flex-shrink: 0 !important;
+        white-space: nowrap !important;
+    }
+
+    /* REMOVE HI ADMIN BOX */
+
+    .navbar .navbar-auth .premium-user-name {
+        display: inline-flex !important;
+        align-items: center !important;
+
+        height: auto !important;
+        padding: 0 !important;
+        margin: 0 !important;
+
+        background: transparent !important;
+        border: none !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+
+        color: #d9bc72 !important;
+        font-family: "Playfair Display", Georgia, serif !important;
+        font-size: 14px !important;
+        font-weight: 500 !important;
+        letter-spacing: 0.3px !important;
+    }
+
+    /* REMOVE ADMIN BUTTON BOX */
+
+    .navbar .navbar-auth .admin-btn {
+        display: inline-flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+
+        width: auto !important;
+        min-width: 0 !important;
+        height: auto !important;
+
+        padding: 0 !important;
+        margin: 0 !important;
+
+        background: transparent !important;
+        border: none !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+
+        color: #e2c36e !important;
+        font-family: "Playfair Display", Georgia, serif !important;
+        font-size: 15px !important;
+        font-weight: 500 !important;
+        letter-spacing: 0.5px !important;
+
+        cursor: pointer;
+        transition: color 0.3s ease !important;
+    }
+
+    .navbar .navbar-auth .admin-btn:hover {
+        background: transparent !important;
+        color: #fff0b5 !important;
+        transform: none !important;
+    }
+
+    /* PROFILE AVATAR */
+
+    .navbar .navbar-auth .cl-userButtonBox {
+        display: flex !important;
+        align-items: center !important;
+        margin: 0 !important;
+    }
+
+    .navbar .navbar-auth .cl-avatarBox {
+        width: 34px !important;
+        height: 34px !important;
+        border: 1px solid rgba(212,175,87,0.65) !important;
+    }
+
+}
+
+/* ==========================================
+   TABLET RESPONSIVENESS
+========================================== */
+
+@media (min-width: 769px) and (max-width: 1050px) {
+
+    .navbar .navbar-container {
+        padding: 0 2% !important;
+        column-gap: 14px !important;
+    }
+
+    .navbar .logo-link {
+        font-size: 24px !important;
+        letter-spacing: 2px !important;
+    }
+
+    .navbar .navbar-menu {
+        gap: 10px !important;
+    }
+
+    .navbar .navbar-menu .nav-btn,
+    .navbar .navbar-menu .nav-link-btn,
+    .navbar .navbar-menu .special-link {
+        font-size: 12px !important;
+    }
+
+    .navbar .navbar-auth {
+        gap: 10px !important;
+    }
+
+    .navbar .navbar-auth .premium-user-name,
+    .navbar .navbar-auth .admin-btn {
+        font-size: 12px !important;
+    }
+}
+
+/* ==========================================
+   MOBILE RESPONSIVENESS
+   Preserve existing hamburger menu
+========================================== */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        height: 70px !important;
+        min-height: 70px !important;
+    }
+
+    .navbar .navbar-container {
+        height: 70px !important;
+        min-height: 70px !important;
+        padding: 0 18px !important;
+    }
+
+    .navbar .navbar-logo .logo-link {
+        font-size: 24px !important;
+        letter-spacing: 2px !important;
+    }
+
+    .navbar .navbar-auth {
+        display: none !important;
+    }
+}
+
+
+
+/* Keep Hi Admin on a single line */
+
+.navbar .navbar-auth .premium-user-name {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    white-space: nowrap !important;
+    word-break: keep-all !important;
+    overflow-wrap: normal !important;
+
+    width: max-content !important;
+    min-width: max-content !important;
+    flex-shrink: 0 !important;
+
+    height: auto !important;
+    padding: 0 !important;
+    margin: 0 !important;
+
+    background: transparent !important;
+    border: none !important;
+    color: #d9bc72 !important;
+}
+
+/* Keep admin items in one horizontal line */
+
+.navbar .navbar-auth {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    white-space: nowrap !important;
+    gap: 16px !important;
+}
