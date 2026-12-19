@@ -12405,3 +12405,213 @@ body,
 
   /* Product section remains unchanged */
 }
+
+/* =====================================
+   INTERIOR PAGE — MOBILE HERO FIX
+===================================== */
+
+@media screen and (max-width: 768px) {
+
+  /* Keep content below fixed navbar */
+  .page-hero.interior-hero {
+    width: 100% !important;
+    margin-top: 72px !important;
+
+    height: 260px !important;
+    min-height: 260px !important;
+
+    padding: 28px 20px !important;
+    box-sizing: border-box !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-align: center !important;
+
+    position: relative !important;
+    overflow: hidden !important;
+  }
+
+  /* Keep heading and paragraph above effects */
+  .interior-hero .hero-content {
+    position: relative !important;
+    z-index: 5 !important;
+
+    width: 100% !important;
+    max-width: 340px !important;
+    margin: 0 auto !important;
+    padding: 0 !important;
+  }
+
+  .interior-hero h1 {
+    display: block !important;
+    position: relative !important;
+    z-index: 6 !important;
+
+    font-size: 30px !important;
+    line-height: 1.25 !important;
+    letter-spacing: .5px !important;
+
+    margin: 0 0 14px !important;
+    color: #fff !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+  }
+
+  .interior-hero p {
+    position: relative !important;
+    z-index: 6 !important;
+
+    font-size: 14px !important;
+    line-height: 1.65 !important;
+    margin: 0 auto !important;
+
+    max-width: 320px !important;
+    color: rgba(255,255,255,.9) !important;
+  }
+
+  /* Keep hero effects behind text */
+  .interior-hero::before,
+  .interior-hero::after {
+    z-index: 1 !important;
+    pointer-events: none !important;
+  }
+
+  /* Product section remains unchanged */
+}
+
+/* =====================================
+   INTERIOR PAGE — MOBILE HERO FIX
+===================================== */
+
+@media screen and (max-width: 768px) {
+
+  /* Keep content below fixed navbar */
+  .page-hero.interior-hero {
+    width: 100% !important;
+    margin-top: 72px !important;
+
+    height: 260px !important;
+    min-height: 260px !important;
+
+    padding: 28px 20px !important;
+    box-sizing: border-box !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-align: center !important;
+
+    position: relative !important;
+    overflow: hidden !important;
+  }
+
+  /* Keep heading and paragraph above effects */
+  .interior-hero .hero-content {
+    position: relative !important;
+    z-index: 5 !important;
+
+    width: 100% !important;
+    max-width: 340px !important;
+    margin: 0 auto !important;
+    padding: 0 !important;
+  }
+
+  .interior-hero h1 {
+    display: block !important;
+    position: relative !important;
+    z-index: 6 !important;
+
+    font-size: 30px !important;
+    line-height: 1.25 !important;
+    letter-spacing: .5px !important;
+
+    margin: 0 0 14px !important;
+    color: #fff !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+  }
+
+  .interior-hero p {
+    position: relative !important;
+    z-index: 6 !important;
+
+    font-size: 14px !important;
+    line-height: 1.65 !important;
+    margin: 0 auto !important;
+
+    max-width: 320px !important;
+    color: rgba(255,255,255,.9) !important;
+  }
+
+  /* Keep hero effects behind text */
+  .interior-hero::before,
+  .interior-hero::after {
+    z-index: 1 !important;
+    pointer-events: none !important;
+  }
+
+  /* Product section remains unchanged */
+}
+
+/* PREMIUM MOBILE PROFILE ICON */
+
+@media (max-width: 360 px) {
+
+  .mobile-profile-icon,
+  .mobile-admin-btn .mobile-profile-icon,
+  .mobile-auth .profile-icon,
+  .mobile-auth .avatar {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    width: 44px !important;
+    height: 44px !important;
+    min-width: 44px !important;
+    max-width: 44px !important;
+    flex: 0 0 44px !important;
+
+    margin: 0 !important;
+    padding: 3px !important;
+
+    border-radius: 50% !important;
+    overflow: hidden !important;
+    box-sizing: border-box !important;
+
+    background: radial-gradient(
+      circle at 35% 25%,
+      #292929,
+      #080808 75%
+    ) !important;
+
+    border: 1.5px solid #d4af37 !important;
+
+    box-shadow:
+      0 0 0 2px rgba(212,175,55,.12),
+      0 3px 12px rgba(0,0,0,.45) !important;
+
+    vertical-align: middle !important;
+  }
+
+  .mobile-profile-icon img,
+  .mobile-admin-btn img,
+  .mobile-auth .avatar img {
+    width: 100% !important;
+    height: 100% !important;
+    display: block !important;
+    object-fit: contain !important;
+    object-position: center !important;
+    border-radius: 50% !important;
+    margin: 0 !important;
+  }
+
+  .mobile-admin-btn,
+  .mobile-auth .admin-btn {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 12px !important;
+  }
+}
+
