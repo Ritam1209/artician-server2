@@ -13151,3 +13151,45 @@ body,
     gap: 8px !important;
   }
 }
+
+/* FINAL NAVBAR SIZE & RIGHT ALIGNMENT */
+@media (min-width: 769px) {
+
+  .navbar .navbar-container {
+    padding-left: 4% !important;
+    padding-right: 2.5% !important;
+    column-gap: 22px !important;
+  }
+
+  /* Logo slightly bigger */
+  .navbar .navbar-logo .logo-link {
+    font-size: 30px !important;
+    letter-spacing: 2.2px !important;
+  }
+
+  /* Navigation text bigger */
+  .navbar .navbar-menu {
+    gap: 14px !important;
+  }
+
+  .navbar .navbar-menu > a,
+  .navbar .navbar-menu > button,
+  .navbar .navbar-menu .nav-btn,
+  .navbar .navbar-menu .nav-link-btn,
+  .navbar .navbar-menu .special-link {
+    font-size: 15px !important;
+  }
+
+  /* Push admin section to the extreme right */
+  .navbar .navbar-auth {
+    justify-self: end !important;
+    margin-left: auto !important;
+    gap: 13px !important;
+  }
+
+  .navbar .navbar-auth .premium-user-name,
+  .navbar .navbar-auth .admin-btn,
+  .navbar .navbar-auth .login-btn {
+    font-size: 15px !important;
+  }
+}
