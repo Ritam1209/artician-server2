@@ -3297,3 +3297,303 @@
   }
 }
 
+
+/* ==========================================
+   ARTELLIER - PREMIUM LUXURY NAVBAR
+   Original Black & Gold Design
+========================================== */
+
+@media (min-width: 769px) {
+
+  .navbar {
+    height: 88px !important;
+    width: 100%;
+    background: #050505 !important;
+    border-bottom: 1px solid rgba(212, 175, 55, 0.32) !important;
+    box-shadow:
+      0 5px 25px rgba(0, 0, 0, 0.45),
+      0 1px 8px rgba(212, 175, 55, 0.06) !important;
+    position: sticky !important;
+    top: 0;
+    z-index: 9999;
+  }
+
+  .navbar.scrolled {
+    background: #050505 !important;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.55) !important;
+  }
+
+  .navbar-container {
+    max-width: 1600px !important;
+    height: 100% !important;
+    min-height: 88px !important;
+    margin: auto !important;
+    padding: 0 5% !important;
+
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 25px !important;
+  }
+
+  /* PREMIUM LOGO */
+
+  .navbar-logo {
+    flex: 0 0 auto !important;
+    margin: 0 !important;
+  }
+
+  .navbar-logo .logo-link {
+    font-family: "Playfair Display", Georgia, serif !important;
+    font-size: 29px !important;
+    font-weight: 500 !important;
+    letter-spacing: 3.5px !important;
+
+    color: #d4af57 !important;
+    text-decoration: none !important;
+    white-space: nowrap;
+
+    text-shadow: 0 0 15px rgba(212, 175, 87, 0.18);
+    transition: color 0.3s ease;
+  }
+
+  .navbar-logo .logo-link:hover {
+    color: #f4df9a !important;
+  }
+
+  /* PREMIUM NAVIGATION */
+
+  .navbar-menu {
+    display: flex !important;
+    flex: 1 1 auto !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    flex-direction: row !important;
+    gap: clamp(14px, 1.8vw, 27px) !important;
+
+    position: static !important;
+    width: auto !important;
+    height: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+
+    transform: none !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+  }
+
+  /* NAVIGATION TEXT */
+
+  .navbar-menu .nav-btn,
+  .navbar-menu .nav-link-btn,
+  .navbar-menu .special-link {
+
+    position: relative !important;
+
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    flex: 0 0 auto !important;
+    width: auto !important;
+    height: auto !important;
+
+    padding: 10px 0 !important;
+    margin: 0 !important;
+
+    background: transparent !important;
+    border: none !important;
+    border-radius: 0 !important;
+
+    font-family: "Playfair Display", Georgia, serif !important;
+    font-size: 15px !important;
+    font-weight: 500 !important;
+    letter-spacing: 0.5px !important;
+
+    color: #e8e5dc !important;
+    text-decoration: none !important;
+    white-space: nowrap !important;
+
+    cursor: pointer;
+    transition: color 0.3s ease;
+  }
+
+  /* GOLD UNDERLINE ANIMATION */
+
+  .navbar-menu .nav-btn::after,
+  .navbar-menu .nav-link-btn::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 3px;
+
+    width: 0;
+    height: 1px;
+
+    background: linear-gradient(
+      90deg,
+      #a88435,
+      #f2d98b
+    );
+
+    transition: width 0.3s ease;
+  }
+
+  .navbar-menu .nav-btn:hover::after,
+  .navbar-menu .nav-link-btn:hover::after {
+    width: 100%;
+  }
+
+  .navbar-menu .nav-btn:hover,
+  .navbar-menu .nav-link-btn:hover,
+  .navbar-menu .nav-btn.active,
+  .navbar-menu .nav-link-btn.active {
+    color: #e4c36c !important;
+  }
+
+  /* COLLECTION */
+
+  .navbar-menu .special-link {
+    color: #d9b65b !important;
+    font-size: 15px !important;
+    letter-spacing: 0.7px !important;
+  }
+
+  .navbar-menu .special-link:hover,
+  .navbar-menu .special-link.active-special {
+    color: #f4dc93 !important;
+  }
+
+  /* AUTHENTICATION */
+
+  .navbar-auth {
+    display: flex !important;
+    flex: 0 0 auto !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    gap: 17px !important;
+    margin: 0 !important;
+  }
+
+  /* LOGIN */
+
+  .navbar-auth .login-btn {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+
+    padding: 10px 8px !important;
+
+    background: transparent !important;
+    border: none !important;
+    border-radius: 0 !important;
+
+    color: #f1e9d5 !important;
+    font-family: "Playfair Display", Georgia, serif !important;
+    font-size: 14px !important;
+    letter-spacing: 0.5px !important;
+
+    text-decoration: none !important;
+    white-space: nowrap;
+    transition: color 0.3s ease;
+  }
+
+  .navbar-auth .login-btn:hover {
+    color: #d4af57 !important;
+  }
+
+  /* SIGN UP */
+
+  .navbar-auth .signup-btn {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+
+    min-width: 105px !important;
+    height: 43px !important;
+    padding: 0 22px !important;
+
+    background: linear-gradient(
+      135deg,
+      #d7b65d,
+      #f0d98c,
+      #c69e42
+    ) !important;
+
+    border: 1px solid #d7b65d !important;
+    border-radius: 5px !important;
+
+    color: #100e08 !important;
+    font-family: "Playfair Display", Georgia, serif !important;
+    font-size: 14px !important;
+    font-weight: 600 !important;
+
+    text-decoration: none !important;
+    white-space: nowrap;
+
+    box-shadow: 0 3px 14px rgba(212, 175, 55, 0.17);
+    transition: all 0.3s ease;
+  }
+
+  .navbar-auth .signup-btn:hover {
+    background: #f5e3a5 !important;
+    box-shadow: 0 5px 22px rgba(212, 175, 55, 0.3);
+    transform: translateY(-1px);
+  }
+
+  /* ADMIN AND USER */
+
+  .navbar-auth .user-greeting,
+  .navbar-auth .admin-btn {
+    white-space: nowrap;
+  }
+
+  /* HIDE MOBILE ELEMENTS */
+
+  .navbar .hamburger,
+  .navbar .mobile-overlay,
+  .navbar .mobile-auth {
+    display: none !important;
+  }
+}
+
+/* MEDIUM DESKTOP */
+
+@media (min-width: 769px) and (max-width: 1100px) {
+
+  .navbar-container {
+    padding: 0 2.5% !important;
+    gap: 12px !important;
+  }
+
+  .navbar-logo .logo-link {
+    font-size: 23px !important;
+    letter-spacing: 2px !important;
+  }
+
+  .navbar-menu {
+    gap: 12px !important;
+  }
+
+  .navbar-menu .nav-btn,
+  .navbar-menu .nav-link-btn,
+  .navbar-menu .special-link {
+    font-size: 12px !important;
+    letter-spacing: 0 !important;
+  }
+
+  .navbar-auth {
+    gap: 8px !important;
+  }
+
+  .navbar-auth .signup-btn {
+    min-width: 85px !important;
+    padding: 0 12px !important;
+  }
+}
