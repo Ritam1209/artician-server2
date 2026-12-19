@@ -13606,3 +13606,63 @@ body,
     white-space: nowrap !important;
   }
 }
+
+/* ARTELLIER — LEFT LOGO & BALANCED NAVBAR */
+
+@media (min-width: 769px) {
+
+  .navbar .navbar-container {
+    width: 100% !important;
+    max-width: 1600px !important;
+    padding-left: clamp(20px, 2.5vw, 40px) !important;
+    padding-right: clamp(20px, 2.5vw, 40px) !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 24px !important;
+  }
+
+  /* Logo firmly on the left */
+  .navbar .navbar-logo {
+    flex: 0 0 auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    justify-self: start !important;
+  }
+
+  .navbar .navbar-logo .logo-link {
+    font-size: 30px !important;
+    letter-spacing: 2px !important;
+    white-space: nowrap !important;
+  }
+
+  /* Navigation balanced in the middle */
+  .navbar .navbar-menu {
+    flex: 1 1 auto !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: clamp(14px, 1.8vw, 24px) !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .navbar .navbar-menu > .nav-btn,
+  .navbar .navbar-menu > .nav-link-btn,
+  .navbar .navbar-menu > .special-link {
+    font-size: 15px !important;
+    white-space: nowrap !important;
+    flex-shrink: 0 !important;
+  }
+
+  /* Admin and profile at the far right */
+  .navbar .navbar-container > .navbar-auth {
+    flex: 0 0 auto !important;
+    margin-left: auto !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    gap: 12px !important;
+  }
+}
