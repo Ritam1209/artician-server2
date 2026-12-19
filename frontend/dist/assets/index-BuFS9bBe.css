@@ -13585,3 +13585,24 @@ body,
     font-size: 12px !important;
   }
 }
+
+/* DESKTOP NAV LINKS — MORE SPACE & BIGGER FONT */
+
+@media (min-width: 769px) {
+
+  .navbar .navbar-menu {
+    justify-content: space-evenly !important;
+    gap: 20px !important;
+    padding: 0 12px !important;
+  }
+
+  .navbar .navbar-menu > .nav-btn,
+  .navbar .navbar-menu > .nav-link-btn,
+  .navbar .navbar-menu > .special-link {
+    font-size: 16px !important;
+    font-weight: 500 !important;
+    letter-spacing: .25px !important;
+    padding: 6px 3px !important;
+    white-space: nowrap !important;
+  }
+}
