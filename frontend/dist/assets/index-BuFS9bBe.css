@@ -11299,3 +11299,66 @@ body,
     display: none !important;
   }
 }
+
+/* =====================================
+   ORIGINAL MOBILE NAVBAR RESTORE
+===================================== */
+
+@media (max-width: 768px) {
+
+  .navbar-container {
+    padding: 14px 20px !important;
+  }
+
+  /* Hamburger */
+  .hamburger {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 5px !important;
+    cursor: pointer !important;
+    z-index: 1001 !important;
+  }
+
+  .hamburger span {
+    width: 24px !important;
+    height: 2px !important;
+    background: #fff !important;
+  }
+
+  /* Original dropdown menu */
+  .navbar-menu {
+    display: none !important;
+    flex-direction: column !important;
+    background: #000 !important;
+    position: absolute !important;
+    top: 80px !important;
+    left: 0 !important;
+    right: auto !important;
+    bottom: auto !important;
+    width: 100% !important;
+    height: auto !important;
+    padding: 20px 0 !important;
+    gap: 20px !important;
+    text-align: center !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    transform: none !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    overflow: visible !important;
+    z-index: 1000 !important;
+  }
+
+  .navbar-menu.active {
+    display: flex !important;
+  }
+
+  /* Remove the later full-screen overlay design */
+  .mobile-overlay,
+  .mobile-overlay.active {
+    display: none !important;
+  }
+}
