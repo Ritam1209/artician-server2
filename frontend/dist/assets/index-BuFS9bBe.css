@@ -9702,3 +9702,140 @@ body,
         border-radius: 5px !important;
     }
 }
+
+/* ==========================================
+   ARTELLIER - MOBILE AUTH FINAL CORRECTION
+   Optimized for 360px
+========================================== */
+
+@media (max-width: 768px) {
+
+    /* AUTH CONTAINER */
+
+    .navbar .navbar-menu .mobile-auth {
+        display: grid !important;
+
+        grid-template-columns: minmax(0, 1fr) auto 36px !important;
+        align-items: center !important;
+        justify-content: stretch !important;
+
+        width: 100% !important;
+        min-width: 0 !important;
+        max-width: 100% !important;
+
+        box-sizing: border-box !important;
+
+        gap: 12px !important;
+
+        padding: 18px 0 !important;
+        margin: 12px 0 0 !important;
+
+        border-top: 1px solid rgba(212,175,87,.35) !important;
+
+        overflow: visible !important;
+    }
+
+    /* HI ADMIN */
+
+    .navbar .navbar-menu .mobile-auth .user-greeting,
+    .navbar .navbar-menu .mobile-auth .premium-user-name {
+        display: block !important;
+
+        width: auto !important;
+        min-width: 0 !important;
+        max-width: 100% !important;
+
+        margin: 0 !important;
+        padding: 0 !important;
+
+        font-family: "Playfair Display", Georgia, serif !important;
+        font-size: 14px !important;
+        font-weight: 500 !important;
+
+        color: #e2c36e !important;
+
+        white-space: nowrap !important;
+        text-align: left !important;
+
+        background: transparent !important;
+        border: none !important;
+        box-shadow: none !important;
+    }
+
+    /* ADMIN BUTTON - NO LARGE BOX */
+
+    .navbar .navbar-menu .mobile-auth .admin-btn {
+        all: unset !important;
+
+        display: inline-flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+
+        width: auto !important;
+        min-width: 0 !important;
+        max-width: max-content !important;
+
+        height: 36px !important;
+        padding: 0 8px !important;
+        margin: 0 !important;
+
+        box-sizing: border-box !important;
+
+        font-family: "Playfair Display", Georgia, serif !important;
+        font-size: 14px !important;
+        font-weight: 500 !important;
+
+        color: #e2c36e !important;
+        white-space: nowrap !important;
+
+        background: transparent !important;
+        border: none !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+
+        cursor: pointer !important;
+    }
+
+    /* CLERK PROFILE WRAPPER */
+
+    .navbar .navbar-menu .mobile-auth .cl-userButton-root {
+        display: flex !important;
+
+        align-items: center !important;
+        justify-content: center !important;
+
+        width: 36px !important;
+        min-width: 36px !important;
+        height: 36px !important;
+
+        margin: 0 !important;
+        padding: 0 !important;
+
+        flex: 0 0 36px !important;
+    }
+
+    /* PROFILE AVATAR */
+
+    .navbar .navbar-menu .mobile-auth .cl-avatarBox {
+        width: 34px !important;
+        height: 34px !important;
+
+        border: 1px solid #c9a64e !important;
+        border-radius: 50% !important;
+    }
+
+    /* LOGIN / SIGNUP WHEN SIGNED OUT */
+
+    .navbar .navbar-menu .mobile-auth:has(.login-btn) {
+        display: flex !important;
+        flex-direction: row !important;
+        gap: 12px !important;
+    }
+
+    .navbar .navbar-menu .mobile-auth .login-btn,
+    .navbar .navbar-menu .mobile-auth .signup-btn {
+        flex: 1 1 50% !important;
+        min-width: 0 !important;
+        height: 43px !important;
+    }
+}
