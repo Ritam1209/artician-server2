@@ -13355,3 +13355,233 @@ body,
     font-size: 11px !important;
   }
 }
+
+/* ==========================================
+   ARTELLIER — DESKTOP NAVBAR FINAL
+   Based on actual Navbar.jsx structure
+========================================== */
+
+@media (min-width: 769px) {
+
+  .navbar {
+    width: 100% !important;
+    height: 82px !important;
+    min-height: 82px !important;
+    background: #050505 !important;
+    position: relative !important;
+    z-index: 1000 !important;
+  }
+
+  .navbar .navbar-container {
+    width: 100% !important;
+    max-width: 1600px !important;
+    height: 82px !important;
+    min-height: 82px !important;
+
+    margin: 0 auto !important;
+    padding: 0 3.5% !important;
+
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+
+    gap: 22px !important;
+    box-sizing: border-box !important;
+  }
+
+  /* LOGO — LEFT */
+  .navbar .navbar-logo {
+    flex: 0 0 auto !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .navbar .navbar-logo .logo-link {
+    display: block !important;
+    font-size: 29px !important;
+    letter-spacing: 2px !important;
+    line-height: 1.2 !important;
+    white-space: nowrap !important;
+    margin: 0 !important;
+  }
+
+  /* HIDE HAMBURGER ON DESKTOP */
+  .navbar .hamburger {
+    display: none !important;
+  }
+
+  .navbar .mobile-overlay {
+    display: none !important;
+  }
+
+  /* CENTER NAVIGATION */
+  .navbar .navbar-menu {
+    position: static !important;
+
+    flex: 1 1 auto !important;
+    width: auto !important;
+    min-width: 0 !important;
+    height: 100% !important;
+
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: center !important;
+    flex-wrap: nowrap !important;
+
+    gap: clamp(10px, 1.25vw, 18px) !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    background: transparent !important;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+
+    transform: none !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    overflow: visible !important;
+  }
+
+  /* ONLY DIRECT NAVIGATION BUTTONS */
+  .navbar .navbar-menu > .nav-btn,
+  .navbar .navbar-menu > .nav-link-btn,
+  .navbar .navbar-menu > .special-link {
+    display: inline-flex !important;
+    flex: 0 0 auto !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    width: auto !important;
+    min-width: max-content !important;
+    height: 42px !important;
+
+    margin: 0 !important;
+    padding: 5px 0 !important;
+
+    font-family: Georgia, serif !important;
+    font-size: 14px !important;
+    font-weight: 400 !important;
+    letter-spacing: .1px !important;
+    line-height: 1.3 !important;
+
+    white-space: nowrap !important;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+
+    cursor: pointer !important;
+  }
+
+  .navbar .navbar-menu > .special-link {
+    color: #d4af57 !important;
+  }
+
+  /* IMPORTANT: MOBILE AUTH MUST NOT SHOW ON DESKTOP */
+  .navbar .navbar-menu > .mobile-auth {
+    display: none !important;
+  }
+
+  /* DESKTOP AUTH — FAR RIGHT */
+  .navbar .navbar-container > .navbar-auth {
+    flex: 0 0 auto !important;
+
+    width: auto !important;
+    min-width: max-content !important;
+
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    flex-wrap: nowrap !important;
+
+    gap: 12px !important;
+    margin: 0 0 0 auto !important;
+    padding: 0 !important;
+
+    position: static !important;
+    transform: none !important;
+  }
+
+  .navbar .navbar-auth .user-greeting,
+  .navbar .navbar-auth .premium-user-name,
+  .navbar .navbar-auth .admin-btn,
+  .navbar .navbar-auth .login-btn,
+  .navbar .navbar-auth .signup-btn {
+    display: inline-flex !important;
+    align-items: center !important;
+
+    width: auto !important;
+    min-width: max-content !important;
+    height: 36px !important;
+
+    margin: 0 !important;
+    padding: 0 2px !important;
+
+    font-family: Georgia, serif !important;
+    font-size: 14px !important;
+    white-space: nowrap !important;
+    flex-shrink: 0 !important;
+  }
+
+  /* CLERK PROFILE — ONE DESKTOP AVATAR */
+  .navbar .navbar-auth .cl-userButtonBox {
+    display: flex !important;
+    align-items: center !important;
+    flex-shrink: 0 !important;
+    margin: 0 !important;
+  }
+
+  .navbar .navbar-auth .cl-avatarBox {
+    width: 36px !important;
+    height: 36px !important;
+    flex: 0 0 36px !important;
+  }
+
+  /* Keep mobile auth hidden even when signed in */
+  .navbar .navbar-menu .mobile-auth,
+  .navbar .navbar-menu .mobile-auth .cl-userButtonBox {
+    display: none !important;
+  }
+}
+
+/* SMALL DESKTOP */
+@media (min-width: 769px) and (max-width: 1050px) {
+
+  .navbar .navbar-container {
+    padding-left: 2.5% !important;
+    padding-right: 2.5% !important;
+    gap: 14px !important;
+  }
+
+  .navbar .navbar-logo .logo-link {
+    font-size: 25px !important;
+    letter-spacing: 1.5px !important;
+  }
+
+  .navbar .navbar-menu {
+    gap: 9px !important;
+  }
+
+  .navbar .navbar-menu > .nav-btn,
+  .navbar .navbar-menu > .nav-link-btn,
+  .navbar .navbar-menu > .special-link {
+    font-size: 12px !important;
+  }
+
+  .navbar .navbar-auth {
+    gap: 8px !important;
+  }
+
+  .navbar .navbar-auth .premium-user-name,
+  .navbar .navbar-auth .admin-btn {
+    font-size: 12px !important;
+  }
+}
