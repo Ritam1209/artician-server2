@@ -7641,3 +7641,132 @@ body,
         letter-spacing: 2.3px !important;
     }
 }
+
+/* =====================================
+   ARTELLIER - PREMIUM SPACING FIX
+===================================== */
+
+@media (min-width: 769px) {
+
+    .navbar .navbar-container {
+        display: grid !important;
+        grid-template-columns: 235px minmax(0, 1fr) 220px !important;
+        align-items: center !important;
+        column-gap: 20px !important;
+        padding: 0 5% !important;
+    }
+
+    /* LOGO */
+    .navbar .navbar-logo {
+        justify-self: start !important;
+        margin: 0 !important;
+    }
+
+    .navbar .logo-link {
+        font-size: 30px !important;
+        letter-spacing: 2.5px !important;
+        white-space: nowrap !important;
+    }
+
+    /* NAVIGATION */
+    .navbar .navbar-menu {
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        flex-wrap: nowrap !important;
+
+        gap: clamp(12px, 1.35vw, 20px) !important;
+
+        min-width: 0 !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    .navbar .navbar-menu .nav-btn,
+    .navbar .navbar-menu .nav-link-btn,
+    .navbar .navbar-menu .special-link {
+        font-size: 14px !important;
+        letter-spacing: 0.2px !important;
+        white-space: nowrap !important;
+        flex-shrink: 0 !important;
+    }
+
+    /* COLLECTION */
+    .navbar .navbar-menu .special-link {
+        margin-right: 5px !important;
+        color: #d4af57 !important;
+    }
+
+    /* ADMIN SECTION */
+    .navbar .navbar-auth {
+        display: flex !important;
+        align-items: center !important;
+        justify-content: flex-end !important;
+        flex-direction: row !important;
+        flex-wrap: nowrap !important;
+
+        gap: 14px !important;
+        width: 220px !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    /* HI ADMIN */
+    .navbar .navbar-auth .premium-user-name {
+        font-size: 14px !important;
+        white-space: nowrap !important;
+        flex-shrink: 0 !important;
+        margin-right: 2px !important;
+    }
+
+    /* ADMIN BUTTON */
+    .navbar .navbar-auth .admin-btn {
+        font-size: 14px !important;
+        min-width: 72px !important;
+        height: 38px !important;
+        padding: 0 13px !important;
+        border-radius: 7px !important;
+        flex-shrink: 0 !important;
+    }
+
+    /* PROFILE */
+    .navbar .navbar-auth .cl-avatarBox {
+        width: 34px !important;
+        height: 34px !important;
+        flex-shrink: 0 !important;
+    }
+}
+
+/* TABLET */
+@media (min-width: 769px) and (max-width: 1100px) {
+
+    .navbar .navbar-container {
+        grid-template-columns: 190px minmax(0,1fr) 185px !important;
+        padding: 0 2.5% !important;
+        column-gap: 10px !important;
+    }
+
+    .navbar .logo-link {
+        font-size: 23px !important;
+    }
+
+    .navbar .navbar-menu {
+        gap: 9px !important;
+    }
+
+    .navbar .navbar-menu .nav-btn,
+    .navbar .navbar-menu .nav-link-btn,
+    .navbar .navbar-menu .special-link {
+        font-size: 11px !important;
+    }
+
+    .navbar .navbar-auth {
+        width: 185px !important;
+        gap: 8px !important;
+    }
+
+    .navbar .navbar-auth .premium-user-name,
+    .navbar .navbar-auth .admin-btn {
+        font-size: 11px !important;
+    }
+}
