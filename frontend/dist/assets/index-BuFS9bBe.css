@@ -11704,3 +11704,251 @@ body,
     display: none !important;
   }
 }
+
+/* ==========================================
+   ARTELLIER — FULL HEIGHT PREMIUM BLACK MENU
+========================================== */
+
+@media screen and (max-width: 768px) {
+
+  .navbar {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    width: 100% !important;
+    height: 72px !important;
+    background: #000 !important;
+    z-index: 100002 !important;
+  }
+
+  .navbar-container {
+    height: 72px !important;
+    width: 100% !important;
+    padding: 12px 18px !important;
+    position: relative !important;
+    z-index: 100003 !important;
+  }
+
+  /* FULL HEIGHT SOLID BLACK MENU */
+  .navbar-menu,
+  .navbar-menu.active {
+    position: fixed !important;
+
+    top: 72px !important;
+    left: 0 !important;
+    right: 0 !important;
+    bottom: 0 !important;
+
+    width: 100vw !important;
+    height: calc(100vh - 72px) !important;
+    height: calc(100dvh - 72px) !important;
+    max-width: none !important;
+    max-height: none !important;
+    min-height: 0 !important;
+
+    margin: 0 !important;
+    padding: 20px 0 35px !important;
+
+    /* Absolutely opaque background */
+    background: #000000 !important;
+    background-color: #000000 !important;
+    background-image: none !important;
+    opacity: 1 !important;
+
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+
+    transform: none !important;
+
+    display: none !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    gap: 10px !important;
+
+    overflow-x: hidden !important;
+    overflow-y: auto !important;
+    box-sizing: border-box !important;
+
+    isolation: isolate !important;
+    z-index: 100001 !important;
+  }
+
+  .navbar-menu.active {
+    display: flex !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+  }
+
+  /* Menu buttons */
+  .navbar-menu a,
+  .navbar-menu button,
+  .navbar-menu .nav-btn,
+  .navbar-menu .nav-link-btn,
+  .navbar-menu .special-link {
+    position: relative !important;
+    z-index: 1 !important;
+
+    width: 86% !important;
+    max-width: 340px !important;
+    min-height: 46px !important;
+    height: auto !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+
+    padding: 11px 15px !important;
+    box-sizing: border-box !important;
+
+    background: #111111 !important;
+    color: #f5f0e5 !important;
+
+    border: 1px solid #292929 !important;
+    border-radius: 9px !important;
+
+    font-family: "Playfair Display", serif !important;
+    font-size: 15px !important;
+  }
+
+  .navbar-menu .special-link {
+    background: #211b0d !important;
+    color: #e5c66b !important;
+    border: 1px solid #806a32 !important;
+  }
+
+  /* User / Admin section */
+  .mobile-auth {
+    position: relative !important;
+    z-index: 1 !important;
+
+    width: 86% !important;
+    max-width: 340px !important;
+    margin: 14px auto 0 !important;
+    padding-top: 16px !important;
+
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 14px !important;
+
+    border-top: 1px solid rgba(212,175,55,.3) !important;
+  }
+
+  .mobile-admin-btn,
+  .mobile-auth .admin-btn {
+    width: 100% !important;
+    max-width: 260px !important;
+    min-height: 50px !important;
+
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 12px !important;
+
+    margin: 0 auto !important;
+    padding: 8px 14px !important;
+
+    background: #111 !important;
+    color: #e5c66b !important;
+    border: 1px solid #665329 !important;
+    border-radius: 12px !important;
+  }
+
+  .mobile-profile-icon,
+  .mobile-auth img,
+  .mobile-auth .profile-icon,
+  .mobile-auth .avatar {
+    width: 38px !important;
+    height: 38px !important;
+    min-width: 38px !important;
+    max-width: 38px !important;
+    flex: 0 0 38px !important;
+
+    border-radius: 50% !important;
+    object-fit: cover !important;
+    border: 2px solid #d4af37 !important;
+    box-sizing: border-box !important;
+  }
+
+  /* Hide overlay */
+  .mobile-overlay,
+  .mobile-overlay.active {
+    display: none !important;
+  }
+
+  .navbar-auth {
+    display: none !important;
+  }
+
+  /* Prevent page scrolling while menu is open */
+  body.menu-open {
+    overflow: hidden !important;
+  }
+}
+
+/* MOBILE ADMIN PROFILE ICON ALIGNMENT */
+
+@media (max-width: 768px) {
+
+  .mobile-auth {
+    width: 100% !important;
+    align-items: center !important;
+    overflow: visible !important;
+  }
+
+  .mobile-auth .admin-btn,
+  .mobile-auth .mobile-admin-btn,
+  .mobile-admin-btn {
+    width: 190px !important;
+    min-width: 190px !important;
+    max-width: 190px !important;
+    min-height: 52px !important;
+    height: 52px !important;
+
+    display: inline-flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 12px !important;
+
+    margin: 0 auto !important;
+    padding: 6px 14px !important;
+    overflow: visible !important;
+    box-sizing: border-box !important;
+  }
+
+  .mobile-profile-icon,
+  .mobile-admin-btn img,
+  .admin-btn img,
+  .mobile-auth .profile-icon,
+  .mobile-auth .avatar {
+    position: static !important;
+    display: inline-flex !important;
+
+    width: 38px !important;
+    height: 38px !important;
+    min-width: 38px !important;
+    max-width: 38px !important;
+    flex: 0 0 38px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    border-radius: 50% !important;
+    object-fit: cover !important;
+    object-position: center !important;
+
+    border: 2px solid #d4af37 !important;
+    background: #171717 !important;
+    box-sizing: border-box !important;
+    vertical-align: middle !important;
+  }
+}
