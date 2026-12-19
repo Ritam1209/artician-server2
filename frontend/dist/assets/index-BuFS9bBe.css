@@ -1926,4 +1926,486 @@
 
 
 }
+/* =========================================
+   ARTELLIER - NAVBAR
+========================================= */
 
+.navbar,
+.navbar * {
+    box-sizing: border-box;
+}
+
+.navbar {
+    width: 100%;
+    background: #050505;
+    border-bottom: 1px solid rgba(212, 175, 55, 0.5);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+
+.navbar.scrolled {
+    background: rgba(5, 5, 5, 0.97);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+}
+
+/* =========================================
+   NAVBAR CONTAINER
+========================================= */
+
+.navbar-container {
+    width: 100%;
+    max-width: 1600px;
+    min-height: 80px;
+    margin: 0 auto;
+    padding: 12px 4%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+/* =========================================
+   LOGO
+========================================= */
+
+.navbar-logo {
+    position: static;
+    flex: 0 0 auto;
+    display: flex;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar-logo .logo-link {
+    position: static;
+    display: inline-block;
+    width: auto;
+    margin: 0;
+    padding: 0;
+
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(20px, 2vw, 28px);
+    font-weight: 500;
+    letter-spacing: 3px;
+    line-height: 1.2;
+    color: #d4af57;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+/* =========================================
+   DESKTOP NAVIGATION MENU
+========================================= */
+
+.navbar-menu {
+    position: static;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1 1 auto;
+    gap: clamp(10px, 1.3vw, 22px);
+
+    width: auto;
+    height: auto;
+    margin: 0;
+    padding: 0;
+    background: transparent;
+    transform: none;
+    visibility: visible;
+    opacity: 1;
+}
+
+/* Reset all navigation buttons */
+
+.navbar-menu .nav-btn,
+.navbar-menu .nav-link-btn,
+.navbar-menu .special-link {
+    position: static;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 auto;
+
+    width: auto;
+    min-width: 0;
+    height: auto;
+    margin: 0;
+    padding: 8px 0;
+
+    border: none;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+
+    font-family: Arial, sans-serif;
+    font-size: clamp(13px, 1.15vw, 16px);
+    font-weight: 500;
+    line-height: 1.4;
+    color: #f1f1f1;
+    text-decoration: none;
+    white-space: nowrap;
+
+    cursor: pointer;
+    transition: color 0.25s ease;
+}
+
+/* Hover and active navigation */
+
+.navbar-menu .nav-btn:hover,
+.navbar-menu .nav-link-btn:hover,
+.navbar-menu .nav-btn.active,
+.navbar-menu .nav-link-btn.active {
+    color: #d4af57;
+}
+
+/* Collection link */
+
+.navbar-menu .special-link {
+    color: #d4af57;
+    border: 1px solid rgba(212, 175, 55, 0.5);
+    border-radius: 25px;
+    padding: 7px 12px;
+}
+
+.navbar-menu .special-link:hover,
+.navbar-menu .special-link.active-special {
+    background: rgba(212, 175, 55, 0.12);
+    color: #f6df94;
+}
+
+/* =========================================
+   DESKTOP AUTHENTICATION
+========================================= */
+
+.navbar-auth {
+    position: static;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex: 0 0 auto;
+    gap: 10px;
+
+    width: auto;
+    margin: 0;
+    padding: 0;
+}
+
+/* Login, Sign Up and Admin buttons */
+
+.navbar-auth .login-btn,
+.navbar-auth .signup-btn,
+.navbar-auth .admin-btn,
+.mobile-auth .login-btn,
+.mobile-auth .signup-btn,
+.mobile-auth .admin-btn {
+    position: static;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 auto;
+
+    width: auto;
+    min-width: 0;
+    height: 38px;
+    margin: 0;
+    padding: 0 15px;
+
+    border-radius: 30px;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1;
+    text-decoration: none;
+    white-space: nowrap;
+
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+/* Login button */
+
+.navbar-auth .login-btn,
+.mobile-auth .login-btn {
+    background: transparent;
+    color: #e4c66b;
+    border: 1px solid #a88a38;
+}
+
+.navbar-auth .login-btn:hover,
+.mobile-auth .login-btn:hover {
+    background: rgba(212, 175, 55, 0.15);
+}
+
+/* Sign Up button */
+
+.navbar-auth .signup-btn,
+.mobile-auth .signup-btn {
+    background: linear-gradient(
+        135deg,
+        #f7e8a6,
+        #d4af37
+    );
+    color: #171107;
+    border: 1px solid #d4af37;
+}
+
+.navbar-auth .signup-btn:hover,
+.mobile-auth .signup-btn:hover {
+    background: #f7e8a6;
+    box-shadow: 0 0 14px rgba(212, 175, 55, 0.3);
+}
+
+/* =========================================
+   SIGNED-IN USER AND ADMIN
+========================================= */
+
+.navbar-auth .user-greeting,
+.mobile-auth .user-greeting {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 auto;
+
+    margin: 0;
+    padding: 8px 12px;
+    border: 1px solid rgba(212, 175, 55, 0.35);
+    border-radius: 25px;
+
+    color: #e4c66b;
+    background: rgba(212, 175, 55, 0.08);
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.navbar-auth .admin-btn,
+.mobile-auth .admin-btn {
+    color: #e4c66b;
+    background: #14120b;
+    border: 1px solid #a88a38;
+}
+
+.navbar-auth .admin-btn:hover,
+.mobile-auth .admin-btn:hover {
+    background: #d4af37;
+    color: #050505;
+}
+
+/* =========================================
+   MOBILE ELEMENTS - HIDDEN ON DESKTOP
+========================================= */
+
+.navbar .hamburger,
+.navbar .mobile-overlay,
+.navbar .mobile-auth {
+    display: none;
+}
+
+/* =========================================
+   TABLET AND SMALL DESKTOP
+========================================= */
+
+@media (max-width: 1250px) {
+
+    .navbar-container {
+        padding: 12px 2%;
+        gap: 14px;
+    }
+
+    .navbar-logo .logo-link {
+        font-size: 21px;
+        letter-spacing: 2px;
+    }
+
+    .navbar-menu {
+        gap: 12px;
+    }
+
+    .navbar-menu .nav-btn,
+    .navbar-menu .nav-link-btn,
+    .navbar-menu .special-link {
+        font-size: 13px;
+    }
+
+    .navbar-auth {
+        gap: 7px;
+    }
+
+    .navbar-auth .login-btn,
+    .navbar-auth .signup-btn,
+    .navbar-auth .admin-btn {
+        padding: 0 11px;
+        font-size: 12px;
+    }
+
+    .navbar-auth .user-greeting {
+        padding: 7px 9px;
+        font-size: 12px;
+    }
+}
+
+/* =========================================
+   MOBILE AND TABLET MENU
+========================================= */
+
+@media (max-width: 1050px) {
+
+    .navbar-container {
+        min-height: 70px;
+        padding: 12px 5%;
+    }
+
+    .navbar-logo .logo-link {
+        font-size: 24px;
+    }
+
+    .navbar .navbar-auth {
+        display: none;
+    }
+
+    /* Hamburger */
+
+    .navbar .hamburger {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 5px;
+
+        width: 42px;
+        height: 42px;
+        padding: 8px;
+        margin: 0;
+
+        background: transparent;
+        border: 1px solid #a88a38;
+        border-radius: 8px;
+        cursor: pointer;
+        z-index: 1003;
+    }
+
+    .hamburger span {
+        display: block;
+        width: 23px;
+        height: 2px;
+        background: #d4af57;
+        transition: transform 0.3s ease, opacity 0.3s ease;
+    }
+
+    .hamburger.active span:nth-child(1) {
+        transform: translateY(7px) rotate(45deg);
+    }
+
+    .hamburger.active span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .hamburger.active span:nth-child(3) {
+        transform: translateY(-7px) rotate(-45deg);
+    }
+
+    /* Mobile overlay */
+
+    .navbar .mobile-overlay.active {
+        position: fixed;
+        inset: 0;
+        display: block;
+        background: rgba(0, 0, 0, 0.65);
+        z-index: 1001;
+    }
+
+    /* Mobile navigation panel */
+
+    .navbar .navbar-menu {
+        position: fixed;
+        top: 0;
+        right: 0;
+        bottom: 0;
+
+        width: min(340px, 85vw);
+        height: 100dvh;
+        padding: 90px 24px 30px;
+
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        justify-content: flex-start;
+        gap: 12px;
+
+        background: #0b0b0b;
+        border-left: 1px solid rgba(212, 175, 55, 0.4);
+        overflow-y: auto;
+
+        transform: translateX(100%);
+        visibility: hidden;
+        opacity: 0;
+        transition:
+            transform 0.3s ease,
+            opacity 0.3s ease,
+            visibility 0.3s ease;
+
+        z-index: 1002;
+    }
+
+    .navbar .navbar-menu.active {
+        transform: translateX(0);
+        visibility: visible;
+        opacity: 1;
+    }
+
+    .navbar-menu .nav-btn,
+    .navbar-menu .nav-link-btn,
+    .navbar-menu .special-link {
+        justify-content: flex-start;
+        width: 100%;
+        padding: 12px 14px;
+        font-size: 16px;
+        border-radius: 8px;
+        text-align: left;
+    }
+
+    .navbar-menu .nav-btn.active,
+    .navbar-menu .nav-link-btn.active {
+        background: rgba(212, 175, 55, 0.1);
+    }
+
+    /* Mobile authentication */
+
+    .navbar .mobile-auth {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 10px;
+        margin-top: 15px;
+        padding-top: 20px;
+        border-top: 1px solid rgba(212, 175, 55, 0.3);
+    }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+
+    .navbar-container {
+        padding: 10px 4%;
+    }
+
+    .navbar-logo .logo-link {
+        font-size: 21px;
+        letter-spacing: 2px;
+    }
+
+    .navbar .navbar-menu {
+        width: 85vw;
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+}
