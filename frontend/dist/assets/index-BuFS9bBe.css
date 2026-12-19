@@ -7770,3 +7770,198 @@ body,
         font-size: 11px !important;
     }
 }
+
+/* =========================================
+   ARTELLIER - ORIGINAL PREMIUM NAVBAR
+   FLEX SPACE-BETWEEN LAYOUT
+========================================= */
+
+@media (min-width: 1051px) {
+
+    /* MAIN CONTAINER */
+
+    .navbar .navbar-container {
+        width: 100% !important;
+        max-width: 1600px !important;
+        min-height: 82px !important;
+
+        margin: 0 auto !important;
+        padding: 12px 5% !important;
+
+        display: flex !important;
+        flex-direction: row !important;
+        align-items: center !important;
+        justify-content: space-between !important;
+
+        gap: 28px !important;
+    }
+
+    /* LOGO - FAR LEFT */
+
+    .navbar .navbar-logo {
+        position: static !important;
+        flex: 0 0 auto !important;
+        margin: 0 !important;
+    }
+
+    .navbar .navbar-logo .logo-link {
+        font-family: Georgia, "Times New Roman", serif !important;
+        font-size: 30px !important;
+        font-weight: 500 !important;
+        letter-spacing: 3px !important;
+        line-height: 1.2 !important;
+        white-space: nowrap !important;
+        color: #d4af57 !important;
+    }
+
+    /* NAVIGATION - CENTER */
+
+    .navbar .navbar-menu {
+        position: static !important;
+
+        display: flex !important;
+        flex: 1 1 auto !important;
+
+        flex-direction: row !important;
+        align-items: center !important;
+        justify-content: center !important;
+
+        gap: clamp(14px, 1.5vw, 23px) !important;
+
+        width: auto !important;
+        min-width: 0 !important;
+        height: auto !important;
+
+        margin: 0 !important;
+        padding: 0 !important;
+
+        background: transparent !important;
+        transform: none !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+    }
+
+    /* NAVIGATION TEXT */
+
+    .navbar .navbar-menu .nav-btn,
+    .navbar .navbar-menu .nav-link-btn,
+    .navbar .navbar-menu .special-link {
+        flex: 0 0 auto !important;
+        width: auto !important;
+        height: 40px !important;
+
+        display: inline-flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+
+        padding: 0 !important;
+        margin: 0 !important;
+
+        font-family: Georgia, serif !important;
+        font-size: 15px !important;
+        font-weight: 400 !important;
+
+        white-space: nowrap !important;
+        line-height: 1.3 !important;
+    }
+
+    /* COLLECTION */
+
+    .navbar .navbar-menu .special-link {
+        color: #d4af57 !important;
+    }
+
+    /* AUTH - FAR RIGHT */
+
+    .navbar .navbar-auth {
+        position: static !important;
+
+        display: flex !important;
+        flex: 0 0 auto !important;
+
+        flex-direction: row !important;
+        flex-wrap: nowrap !important;
+        align-items: center !important;
+        justify-content: flex-end !important;
+
+        width: auto !important;
+        gap: 15px !important;
+
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    /* HI ADMIN */
+
+    .navbar .navbar-auth .premium-user-name {
+        display: inline-flex !important;
+        align-items: center !important;
+
+        flex: 0 0 auto !important;
+        width: max-content !important;
+
+        margin: 0 !important;
+        padding: 0 !important;
+
+        font-size: 14px !important;
+        white-space: nowrap !important;
+
+        color: #d9bc72 !important;
+        background: transparent !important;
+        border: none !important;
+        border-radius: 0 !important;
+    }
+
+    /* ADMIN BUTTON */
+
+    .navbar .navbar-auth .admin-btn {
+        flex: 0 0 auto !important;
+
+        min-width: 72px !important;
+        height: 38px !important;
+        padding: 0 14px !important;
+
+        border: 1px solid #c6a34f !important;
+        border-radius: 7px !important;
+
+        background: #14120b !important;
+        color: #e6c775 !important;
+
+        font-family: Georgia, serif !important;
+        font-size: 14px !important;
+        font-weight: 500 !important;
+        white-space: nowrap !important;
+    }
+
+    /* PROFILE */
+
+    .navbar .navbar-auth .cl-avatarBox {
+        width: 34px !important;
+        height: 34px !important;
+        flex: 0 0 auto !important;
+        border: 1px solid rgba(212,175,87,.65) !important;
+    }
+}
+
+/* DESKTOP + TABLET */
+@media (min-width: 361px) {
+    .navbar .hamburger {
+        display: none !important;
+    }
+
+    .navbar .navbar-menu {
+        display: flex !important;
+    }
+}
+
+/* MOBILE ONLY */
+@media (max-width: 360px) {
+    .navbar .hamburger {
+        display: flex !important;
+    }
+
+    .navbar .navbar-menu {
+        display: flex !important;
+    }
+}
+
