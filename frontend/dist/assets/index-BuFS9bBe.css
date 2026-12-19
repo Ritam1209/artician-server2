@@ -12331,3 +12331,77 @@ body,
   }
 }
 
+
+/* =====================================
+   INTERIOR PAGE — MOBILE HERO FIX
+===================================== */
+
+@media screen and (max-width: 768px) {
+
+  /* Keep content below fixed navbar */
+  .page-hero.interior-hero {
+    width: 100% !important;
+    margin-top: 72px !important;
+
+    height: 260px !important;
+    min-height: 260px !important;
+
+    padding: 28px 20px !important;
+    box-sizing: border-box !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-align: center !important;
+
+    position: relative !important;
+    overflow: hidden !important;
+  }
+
+  /* Keep heading and paragraph above effects */
+  .interior-hero .hero-content {
+    position: relative !important;
+    z-index: 5 !important;
+
+    width: 100% !important;
+    max-width: 340px !important;
+    margin: 0 auto !important;
+    padding: 0 !important;
+  }
+
+  .interior-hero h1 {
+    display: block !important;
+    position: relative !important;
+    z-index: 6 !important;
+
+    font-size: 30px !important;
+    line-height: 1.25 !important;
+    letter-spacing: .5px !important;
+
+    margin: 0 0 14px !important;
+    color: #fff !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+  }
+
+  .interior-hero p {
+    position: relative !important;
+    z-index: 6 !important;
+
+    font-size: 14px !important;
+    line-height: 1.65 !important;
+    margin: 0 auto !important;
+
+    max-width: 320px !important;
+    color: rgba(255,255,255,.9) !important;
+  }
+
+  /* Keep hero effects behind text */
+  .interior-hero::before,
+  .interior-hero::after {
+    z-index: 1 !important;
+    pointer-events: none !important;
+  }
+
+  /* Product section remains unchanged */
+}
