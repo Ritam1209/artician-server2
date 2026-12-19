@@ -10773,3 +10773,217 @@ body,
     padding-right: 13px !important;
   }
 }
+/* ==========================================
+   ARTELLIER — PREMIUM BLACKISH MOBILE MENU
+   Paste at the VERY END of your CSS
+========================================== */
+
+@media (max-width: 768px) {
+
+  /* Mobile navbar */
+  .navbar {
+    background: rgba(8, 8, 8, .97) !important;
+    border-bottom: 1px solid rgba(212, 175, 55, .22) !important;
+    box-shadow: 0 8px 28px rgba(0, 0, 0, .42) !important;
+  }
+
+  .navbar-container {
+    padding: 0 18px !important;
+  }
+
+  /* Hamburger button — blackish background */
+  .hamburger,
+  .menu-toggle {
+    width: 48px !important;
+    height: 48px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    border: 1px solid rgba(212, 175, 55, .28) !important;
+    border-radius: 15px !important;
+    background: linear-gradient(145deg, #202020, #101010) !important;
+    box-shadow:
+      0 6px 20px rgba(0, 0, 0, .48),
+      inset 0 1px rgba(255, 255, 255, .07) !important;
+    z-index: 100001 !important;
+  }
+
+  .hamburger span {
+    background: #e5c66b !important;
+    border-radius: 10px !important;
+  }
+
+  /* Dark background behind the menu */
+  .mobile-overlay {
+    background: rgba(0, 0, 0, .76) !important;
+    backdrop-filter: blur(12px) !important;
+    -webkit-backdrop-filter: blur(12px) !important;
+  }
+
+  /* Main menu panel — preserve original centered layout */
+  .navbar-menu,
+  .navbar-menu.active {
+    position: fixed !important;
+    top: 50% !important;
+    left: 50% !important;
+    right: auto !important;
+    bottom: auto !important;
+
+    width: 86% !important;
+    max-width: 320px !important;
+    height: auto !important;
+    max-height: 88vh !important;
+
+    padding: 18px 15px 20px !important;
+    margin: 0 !important;
+
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    justify-content: center !important;
+    gap: 9px !important;
+
+    transform: translate(-50%, -50%) !important;
+
+    background: linear-gradient(
+      145deg,
+      rgba(27, 27, 27, .98),
+      rgba(8, 8, 8, .98)
+    ) !important;
+
+    border: 1px solid rgba(212, 175, 55, .25) !important;
+    border-radius: 22px !important;
+
+    box-shadow:
+      0 25px 70px rgba(0, 0, 0, .78),
+      0 0 28px rgba(212, 175, 55, .07),
+      inset 0 1px rgba(255, 255, 255, .07) !important;
+
+    backdrop-filter: blur(26px) !important;
+    -webkit-backdrop-filter: blur(26px) !important;
+
+    overflow-y: auto !important;
+    box-sizing: border-box !important;
+    z-index: 99999 !important;
+
+    opacity: 0 !important;
+    visibility: hidden !important;
+    transition:
+      opacity .3s ease,
+      visibility .3s ease !important;
+  }
+
+  .navbar-menu.active {
+    opacity: 1 !important;
+    visibility: visible !important;
+  }
+
+  /* Menu items */
+  .navbar-menu a,
+  .navbar-menu button,
+  .navbar-menu .nav-btn,
+  .navbar-menu .nav-link-btn {
+    width: 100% !important;
+    min-height: 46px !important;
+    padding: 11px 14px !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+
+    background: linear-gradient(
+      110deg,
+      #1b1b1b,
+      #111
+    ) !important;
+
+    color: #eee !important;
+    border: 1px solid rgba(255, 255, 255, .075) !important;
+    border-radius: 11px !important;
+
+    font-family: "Playfair Display", serif !important;
+    font-size: 15px !important;
+    font-weight: 500 !important;
+    letter-spacing: .25px !important;
+    text-align: left !important;
+    text-decoration: none !important;
+
+    box-shadow: inset 0 1px rgba(255, 255, 255, .035) !important;
+    transition: all .25s ease !important;
+  }
+
+  /* Gold accent for Collection / special menu item */
+  .navbar-menu .special-link {
+    color: #f1d47d !important;
+    background: linear-gradient(
+      110deg,
+      rgba(212, 175, 55, .17),
+      rgba(212, 175, 55, .07)
+    ) !important;
+    border: 1px solid rgba(212, 175, 55, .38) !important;
+  }
+
+  /* Premium touch interaction */
+  .navbar-menu a:active,
+  .navbar-menu button:active {
+    background: rgba(212, 175, 55, .15) !important;
+    border-color: rgba(212, 175, 55, .4) !important;
+    transform: scale(.985);
+  }
+
+  /* User / Admin area */
+  .mobile-auth {
+    width: 100% !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 10px !important;
+    margin-top: 10px !important;
+    padding-top: 13px !important;
+    border-top: 1px solid rgba(212, 175, 55, .18) !important;
+  }
+
+  .user-greeting,
+  .premium-user-name,
+  .mobile-user-greeting {
+    color: #e5c66b !important;
+    font-size: 16px !important;
+    font-weight: 600 !important;
+    text-align: center !important;
+  }
+
+  .mobile-auth .login-btn,
+  .mobile-auth .admin-btn,
+  .mobile-admin-btn {
+    min-height: 46px !important;
+    border-radius: 12px !important;
+    background: #191919 !important;
+    color: #f4f0e5 !important;
+    border: 1px solid rgba(212, 175, 55, .25) !important;
+    font-size: 15px !important;
+    box-shadow: inset 0 1px rgba(255, 255, 255, .05) !important;
+  }
+
+  .mobile-auth .signup-btn {
+    min-height: 46px !important;
+    border-radius: 12px !important;
+    background: linear-gradient(135deg, #b8953e, #ead184) !important;
+    color: #111 !important;
+    font-weight: 700 !important;
+    box-shadow: 0 7px 20px rgba(212, 175, 55, .2) !important;
+  }
+
+  /* Keep the existing mobile menu stacking */
+  .navbar-auth {
+    display: none !important;
+  }
+}
+
+/* Respect reduced-motion preference */
+@media (prefers-reduced-motion: reduce) {
+  .navbar-menu,
+  .navbar-menu *,
+  .hamburger {
+    transition: none !important;
+    animation: none !important;
+  }
+}
