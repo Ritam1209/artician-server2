@@ -8097,3 +8097,94 @@ body,
     }
 }
 
+
+/* =====================================
+   ARTELLIER - LUXURY BLACK NAVBAR
+===================================== */
+
+.navbar {
+    background: #050505 !important;
+    background-image: linear-gradient(
+        180deg,
+        #080808 0%,
+        #030303 100%
+    ) !important;
+
+    border-bottom: 1px solid rgba(212,175,87,0.55) !important;
+
+    box-shadow:
+        0 4px 15px rgba(0,0,0,0.65),
+        0 1px 8px rgba(212,175,87,0.08) !important;
+}
+
+/* Navbar container */
+
+.navbar .navbar-container {
+    background: transparent !important;
+}
+
+/* ARTELLIER LOGO */
+
+.navbar .logo-link {
+    color: #d4af57 !important;
+    text-shadow: 0 1px 8px rgba(212,175,87,0.12) !important;
+}
+
+/* Navigation links */
+
+.navbar .navbar-menu .nav-btn,
+.navbar .navbar-menu .nav-link-btn {
+    color: #eee9df !important;
+    transition: color .25s ease !important;
+}
+
+.navbar .navbar-menu .nav-btn:hover,
+.navbar .navbar-menu .nav-link-btn:hover {
+    color: #d4af57 !important;
+}
+
+/* Collection */
+
+.navbar .navbar-menu .special-link {
+    color: #d4af57 !important;
+}
+
+/* Hi Admin */
+
+.navbar .premium-user-name {
+    color: #e0c47a !important;
+    background: transparent !important;
+}
+
+/* Admin */
+
+.navbar .admin-btn {
+    color: #e0c47a !important;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+/* Profile border */
+
+.navbar .cl-avatarBox {
+    border: 1px solid rgba(212,175,87,0.7) !important;
+}
+
+/* Premium gold bottom line */
+
+.navbar::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 1px;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(212,175,87,0.65),
+        transparent
+    );
+    pointer-events: none;
+}
