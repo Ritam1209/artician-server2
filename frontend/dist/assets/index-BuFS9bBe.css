@@ -8514,3 +8514,54 @@ body,
         display: flex !important;
     }
 }
+
+/* =====================================
+   ARTELLIER - NAVIGATION TYPOGRAPHY
+===================================== */
+
+@media (min-width: 769px) {
+
+    .navbar .navbar-menu .nav-btn,
+    .navbar .navbar-menu .nav-link-btn,
+    .navbar .navbar-menu .special-link {
+        font-family: "Playfair Display", Georgia, serif !important;
+
+        font-size: 17px !important;
+        font-weight: 500 !important;
+        letter-spacing: 0.4px !important;
+
+        line-height: 1.4 !important;
+        white-space: nowrap !important;
+
+        height: 44px !important;
+    }
+
+    /* Navigation spacing */
+
+    .navbar .navbar-menu {
+        gap: clamp(15px, 1.7vw, 24px) !important;
+    }
+
+    /* Collection */
+
+    .navbar .navbar-menu .special-link {
+        color: #d4af57 !important;
+        font-size: 17px !important;
+        font-weight: 500 !important;
+    }
+}
+
+/* Tablet adjustment */
+
+@media (min-width: 769px) and (max-width: 1100px) {
+
+    .navbar .navbar-menu .nav-btn,
+    .navbar .navbar-menu .nav-link-btn,
+    .navbar .navbar-menu .special-link {
+        font-size: 13px !important;
+    }
+
+    .navbar .navbar-menu {
+        gap: 10px !important;
+    }
+}
