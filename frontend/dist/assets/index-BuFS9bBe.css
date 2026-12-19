@@ -8188,3 +8188,329 @@ body,
     );
     pointer-events: none;
 }
+
+/* ============================================
+   ARTELLIER - SIGNATURE LUXURY NAVBAR
+   Premium Black & Antique Gold
+============================================ */
+
+.navbar {
+    position: sticky !important;
+    top: 0 !important;
+    z-index: 9999 !important;
+
+    width: 100% !important;
+    height: 82px !important;
+    min-height: 82px !important;
+
+    background: #050505 !important;
+    border-bottom: 1px solid rgba(212,175,87,.45) !important;
+
+    box-shadow:
+        0 5px 22px rgba(0,0,0,.35),
+        0 1px 8px rgba(212,175,87,.06) !important;
+}
+
+.navbar .navbar-container {
+    width: 100% !important;
+    max-width: 1600px !important;
+    height: 82px !important;
+
+    margin: 0 auto !important;
+    padding: 0 5% !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+
+    gap: 25px !important;
+    box-sizing: border-box !important;
+}
+
+/* ============================================
+   LOGO
+============================================ */
+
+.navbar .navbar-logo {
+    flex: 0 0 auto !important;
+    display: flex !important;
+    align-items: center !important;
+    margin: 0 !important;
+}
+
+.navbar .navbar-logo .logo-link {
+    font-family: "Playfair Display", Georgia, serif !important;
+    font-size: 31px !important;
+    font-weight: 500 !important;
+    letter-spacing: 3px !important;
+
+    color: #d4af57 !important;
+    text-decoration: none !important;
+    white-space: nowrap !important;
+
+    transition: color .3s ease !important;
+}
+
+.navbar .navbar-logo .logo-link:hover {
+    color: #f0d58b !important;
+}
+
+/* ============================================
+   CENTER NAVIGATION
+============================================ */
+
+.navbar .navbar-menu {
+    position: static !important;
+
+    display: flex !important;
+    flex: 1 1 auto !important;
+
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    gap: clamp(13px, 1.7vw, 24px) !important;
+
+    width: auto !important;
+    min-width: 0 !important;
+    height: 100% !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+
+    transform: none !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+/* NAVIGATION TYPOGRAPHY */
+
+.navbar .navbar-menu .nav-btn,
+.navbar .navbar-menu .nav-link-btn,
+.navbar .navbar-menu .special-link {
+    position: relative !important;
+
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    flex: 0 0 auto !important;
+    width: auto !important;
+    height: 42px !important;
+
+    padding: 0 !important;
+    margin: 0 !important;
+
+    font-family: "Playfair Display", Georgia, serif !important;
+    font-size: 15px !important;
+    font-weight: 400 !important;
+    letter-spacing: .35px !important;
+
+    line-height: 1.4 !important;
+    white-space: nowrap !important;
+
+    color: #eee9df !important;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+
+    cursor: pointer !important;
+    transition: color .25s ease !important;
+}
+
+/* GOLD HOVER */
+
+.navbar .navbar-menu .nav-btn:hover,
+.navbar .navbar-menu .nav-link-btn:hover {
+    color: #d4af57 !important;
+}
+
+.navbar .navbar-menu .special-link {
+    color: #d4af57 !important;
+}
+
+/* ============================================
+   RIGHT SIDE AUTHENTICATION
+============================================ */
+
+.navbar .navbar-auth {
+    flex: 0 0 auto !important;
+
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+
+    align-items: center !important;
+    justify-content: flex-end !important;
+
+    gap: 17px !important;
+
+    width: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+
+    white-space: nowrap !important;
+}
+
+/* HI ADMIN */
+
+.navbar .navbar-auth .premium-user-name {
+    display: inline-flex !important;
+    align-items: center !important;
+
+    flex: 0 0 auto !important;
+
+    width: max-content !important;
+    height: auto !important;
+
+    padding: 0 !important;
+    margin: 0 !important;
+
+    color: #e0c47a !important;
+
+    font-family: "Playfair Display", Georgia, serif !important;
+    font-size: 15px !important;
+    font-weight: 400 !important;
+
+    white-space: nowrap !important;
+
+    background: transparent !important;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+}
+
+/* ADMIN - NO BOX */
+
+.navbar .navbar-auth button.admin-btn,
+.navbar .navbar-auth .admin-btn {
+    all: unset !important;
+
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    flex: 0 0 auto !important;
+
+    width: auto !important;
+    height: auto !important;
+
+    padding: 5px 0 !important;
+    margin: 0 !important;
+
+    color: #e2c36e !important;
+
+    font-family: "Playfair Display", Georgia, serif !important;
+    font-size: 15px !important;
+    font-weight: 500 !important;
+    letter-spacing: .5px !important;
+
+    white-space: nowrap !important;
+    cursor: pointer !important;
+
+    background: transparent !important;
+    border: none !important;
+    border-radius: 0 !important;
+    outline: none !important;
+    box-shadow: none !important;
+
+    transition: color .25s ease !important;
+}
+
+.navbar .navbar-auth .admin-btn:hover {
+    color: #fff0b5 !important;
+}
+
+/* PROFILE AVATAR */
+
+.navbar .navbar-auth .cl-userButtonBox {
+    display: flex !important;
+    align-items: center !important;
+    flex: 0 0 auto !important;
+    margin: 0 !important;
+}
+
+.navbar .navbar-auth .cl-avatarBox {
+    width: 35px !important;
+    height: 35px !important;
+
+    border: 1px solid rgba(212,175,87,.7) !important;
+    border-radius: 50% !important;
+}
+
+/* ============================================
+   TABLET
+============================================ */
+
+@media (min-width: 769px) and (max-width: 1100px) {
+
+    .navbar .navbar-container {
+        padding: 0 2.5% !important;
+        gap: 14px !important;
+    }
+
+    .navbar .navbar-logo .logo-link {
+        font-size: 24px !important;
+        letter-spacing: 1.8px !important;
+    }
+
+    .navbar .navbar-menu {
+        gap: 10px !important;
+    }
+
+    .navbar .navbar-menu .nav-btn,
+    .navbar .navbar-menu .nav-link-btn,
+    .navbar .navbar-menu .special-link {
+        font-size: 12px !important;
+        letter-spacing: 0 !important;
+    }
+
+    .navbar .navbar-auth {
+        gap: 9px !important;
+    }
+
+    .navbar .navbar-auth .premium-user-name,
+    .navbar .navbar-auth .admin-btn {
+        font-size: 12px !important;
+    }
+}
+
+/* ============================================
+   MOBILE ONLY
+============================================ */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        height: 70px !important;
+        min-height: 70px !important;
+    }
+
+    .navbar .navbar-container {
+        height: 70px !important;
+        min-height: 70px !important;
+
+        padding: 0 18px !important;
+
+        display: flex !important;
+        justify-content: space-between !important;
+        align-items: center !important;
+    }
+
+    .navbar .navbar-logo .logo-link {
+        font-size: 24px !important;
+        letter-spacing: 2px !important;
+    }
+
+    .navbar .navbar-auth {
+        display: none !important;
+    }
+
+    .navbar .hamburger {
+        display: flex !important;
+    }
+}
