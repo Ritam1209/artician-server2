@@ -7602,3 +7602,42 @@ body,
         animation-duration: .01ms !important;
     }
 }
+
+/* ARTELLIER PREMIUM FONT SIZE */
+
+@media (min-width: 769px) {
+
+    /* Logo */
+    .navbar .logo-link {
+        font-size: 30px !important;
+        letter-spacing: 2.8px !important;
+    }
+
+    /* Navigation links */
+    .navbar .navbar-menu .nav-btn,
+    .navbar .navbar-menu .nav-link-btn,
+    .navbar .navbar-menu .special-link {
+        font-size: 15px !important;
+        letter-spacing: 0.3px !important;
+    }
+
+    /* Hi Admin */
+    .navbar .navbar-auth .premium-user-name {
+        font-size: 14px !important;
+        letter-spacing: 0.4px !important;
+    }
+
+    /* Admin button */
+    .navbar .navbar-auth .admin-btn {
+        font-size: 14px !important;
+        letter-spacing: 0.5px !important;
+    }
+}
+
+/* Mobile logo */
+@media (max-width: 768px) {
+    .navbar .logo-link {
+        font-size: 24px !important;
+        letter-spacing: 2.3px !important;
+    }
+}
