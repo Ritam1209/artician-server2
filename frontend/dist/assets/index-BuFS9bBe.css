@@ -11952,3 +11952,164 @@ body,
     vertical-align: middle !important;
   }
 }
+
+/* ===== ARTELLIER MOBILE MENU FINAL FIX ===== */
+
+@media (max-width: 768px) {
+
+  /* Keep navbar fixed without changing page sections */
+  .navbar {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    width: 100% !important;
+    height: 72px !important;
+    background: #000 !important;
+    z-index: 100100 !important;
+  }
+
+  .navbar-container {
+    height: 72px !important;
+    padding: 12px 18px !important;
+  }
+
+  /* Full-screen-width, opaque menu panel */
+  .navbar-menu,
+  .navbar-menu.active {
+    position: fixed !important;
+    inset: 72px 0 0 0 !important;
+
+    width: 100% !important;
+    max-width: none !important;
+    min-width: 0 !important;
+
+    height: calc(100vh - 72px) !important;
+    height: calc(100dvh - 72px) !important;
+    max-height: none !important;
+
+    box-sizing: border-box !important;
+    margin: 0 !important;
+    padding: 18px 0 30px !important;
+
+    display: none !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    gap: 9px !important;
+
+    /* No content visible behind menu */
+    background: #000 !important;
+    background-color: #000 !important;
+    background-image: none !important;
+    opacity: 1 !important;
+
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+
+    border: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+
+    transform: none !important;
+    overflow-x: hidden !important;
+    overflow-y: auto !important;
+
+    isolation: isolate !important;
+    z-index: 100000 !important;
+  }
+
+  .navbar-menu.active {
+    display: flex !important;
+    visibility: visible !important;
+  }
+
+  /* Solid black layer behind menu contents */
+  .navbar-menu.active::before {
+    content: "" !important;
+    position: fixed !important;
+    top: 72px !important;
+    left: 0 !important;
+    right: 0 !important;
+    bottom: 0 !important;
+    width: 100vw !important;
+    background: #000 !important;
+    opacity: 1 !important;
+    z-index: -1 !important;
+    pointer-events: none !important;
+  }
+
+  /* Preserve menu button layout */
+  .navbar-menu a,
+  .navbar-menu button,
+  .navbar-menu .nav-btn,
+  .navbar-menu .nav-link-btn,
+  .navbar-menu .special-link {
+    position: relative !important;
+    z-index: 2 !important;
+    width: 86% !important;
+    max-width: 340px !important;
+    min-height: 44px !important;
+    height: auto !important;
+    padding: 11px 14px !important;
+    box-sizing: border-box !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+
+    background: #111 !important;
+    color: #f5f0e5 !important;
+    border: 1px solid #292929 !important;
+    border-radius: 9px !important;
+  }
+
+  .navbar-menu .special-link {
+    background: #211b0d !important;
+    color: #e5c66b !important;
+    border-color: #806a32 !important;
+  }
+
+  /* Admin profile */
+  .mobile-auth {
+    position: relative !important;
+    z-index: 2 !important;
+    width: 86% !important;
+    max-width: 340px !important;
+    margin: 14px auto 0 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 12px !important;
+  }
+
+  .mobile-admin-btn,
+  .mobile-auth .admin-btn {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 12px !important;
+    width: 190px !important;
+    max-width: 190px !important;
+    min-height: 50px !important;
+    margin: 0 auto !important;
+  }
+
+  .mobile-profile-icon {
+    width: 38px !important;
+    height: 38px !important;
+    min-width: 38px !important;
+    flex: 0 0 38px !important;
+    border-radius: 50% !important;
+    object-fit: cover !important;
+  }
+
+  .mobile-overlay,
+  .mobile-overlay.active {
+    display: none !important;
+  }
+
+  .navbar-auth {
+    display: none !important;
+  }
+}
