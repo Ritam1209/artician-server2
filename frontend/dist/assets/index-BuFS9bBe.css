@@ -5209,3 +5209,116 @@ body {
   }
 }
 
+/* ===== ARTELLIER FINAL NAVBAR POLISH ===== */
+
+@media (min-width: 769px) {
+
+  .navbar .navbar-container {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 20px !important;
+  }
+
+  /* Logo */
+  .navbar .navbar-logo {
+    display: flex !important;
+    align-items: center !important;
+    flex-shrink: 0 !important;
+  }
+
+  .navbar .logo-link {
+    font-size: 28px !important;
+    letter-spacing: 3px !important;
+  }
+
+  /* Navigation alignment */
+  .navbar .navbar-menu {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 20px !important;
+    margin: 0 auto !important;
+  }
+
+  .navbar .navbar-menu .nav-btn,
+  .navbar .navbar-menu .nav-link-btn,
+  .navbar .navbar-menu .special-link {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    align-self: center !important;
+
+    height: 36px !important;
+    line-height: 1 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+
+    font-size: 14px !important;
+    white-space: nowrap !important;
+    transform: none !important;
+  }
+
+  /* Collection */
+  .navbar .navbar-menu .special-link {
+    color: #d4af57 !important;
+    position: static !important;
+    vertical-align: middle !important;
+  }
+
+  /* Login and Sign Up alignment */
+  .navbar .navbar-auth {
+    display: flex !important;
+    align-items: center !important;
+    flex-direction: row !important;
+    gap: 12px !important;
+    flex-shrink: 0 !important;
+  }
+
+  .navbar .navbar-auth .login-btn {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    height: 34px !important;
+    padding: 0 7px !important;
+    margin: 0 !important;
+    font-size: 14px !important;
+  }
+
+  /* Compact luxury Sign Up */
+  .navbar .navbar-auth .signup-btn {
+    width: 76px !important;
+    min-width: 76px !important;
+    height: 34px !important;
+
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    padding: 0 8px !important;
+    margin: 0 !important;
+
+    border-radius: 5px !important;
+    font-size: 12px !important;
+    line-height: 1 !important;
+
+    background: linear-gradient(
+      135deg,
+      #d8b75e,
+      #f0d98b,
+      #c5a044
+    ) !important;
+
+    color: #171107 !important;
+    border: 1px solid #d4af57 !important;
+    box-shadow: 0 2px 8px rgba(212,175,55,0.16) !important;
+  }
+
+  .navbar .navbar-auth .signup-btn:hover {
+    background: #f5df9a !important;
+    transform: translateY(-1px);
+  }
+}
+
