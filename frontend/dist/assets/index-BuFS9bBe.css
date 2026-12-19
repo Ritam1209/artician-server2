@@ -5322,3 +5322,107 @@ body {
   }
 }
 
+
+/* =====================================
+   REMOVE NAVBAR HORIZONTAL SCROLLBAR
+===================================== */
+
+/* Prevent horizontal overflow */
+
+html,
+body,
+#root {
+    max-width: 100%;
+    overflow-x: hidden !important;
+}
+
+.navbar {
+    width: 100% !important;
+    max-width: 100% !important;
+    overflow: visible !important;
+}
+
+.navbar-container {
+    width: 100% !important;
+    max-width: 1500px !important;
+    padding-left: 4% !important;
+    padding-right: 4% !important;
+    gap: 18px !important;
+}
+
+/* Fix navigation width */
+
+.navbar .navbar-menu {
+    min-width: 0 !important;
+    flex: 1 1 auto !important;
+    overflow: hidden !important;
+    gap: clamp(10px, 1.4vw, 19px) !important;
+}
+
+/* Keep links on one line */
+
+.navbar .nav-btn,
+.navbar .nav-link-btn,
+.navbar .special-link {
+    flex-shrink: 0 !important;
+    white-space: nowrap !important;
+}
+
+/* Keep authentication buttons compact */
+
+.navbar .navbar-auth {
+    flex-shrink: 0 !important;
+    gap: 10px !important;
+}
+
+.navbar .navbar-auth .signup-btn {
+    width: 76px !important;
+    min-width: 76px !important;
+    height: 34px !important;
+    padding: 0 8px !important;
+    font-size: 12px !important;
+}
+
+/* Premium gold divider */
+
+.navbar {
+    border-bottom: 1px solid rgba(212, 175, 55, 0.4) !important;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.35) !important;
+}
+
+/* Remove any horizontal scrollbar from navbar */
+
+.navbar-container,
+.navbar-menu {
+    scrollbar-width: none !important;
+}
+
+.navbar-container::-webkit-scrollbar,
+.navbar-menu::-webkit-scrollbar {
+    display: none !important;
+}
+
+/* Tablet adjustment */
+
+@media (min-width: 769px) and (max-width: 1100px) {
+    .navbar-container {
+        padding-left: 2% !important;
+        padding-right: 2% !important;
+        gap: 10px !important;
+    }
+
+    .navbar-menu {
+        gap: 9px !important;
+    }
+
+    .navbar .nav-btn,
+    .navbar .nav-link-btn,
+    .navbar .special-link {
+        font-size: 12px !important;
+    }
+
+    .navbar .logo-link {
+        font-size: 21px !important;
+        letter-spacing: 1.5px !important;
+    }
+}
