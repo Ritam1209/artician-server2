@@ -7965,3 +7965,78 @@ body,
     }
 }
 
+
+/* FINAL ARTELLIER NAVBAR POLISH */
+
+@media (min-width: 1051px) {
+
+    .navbar .navbar-container {
+        display: flex !important;
+        justify-content: space-between !important;
+        align-items: center !important;
+        gap: 28px !important;
+        padding-left: 5% !important;
+        padding-right: 5% !important;
+    }
+
+    .navbar .navbar-logo .logo-link {
+        font-size: 30px !important;
+        letter-spacing: 2.5px !important;
+    }
+
+    .navbar .navbar-menu {
+        gap: 18px !important;
+    }
+
+    .navbar .navbar-menu .nav-btn,
+    .navbar .navbar-menu .nav-link-btn,
+    .navbar .navbar-menu .special-link {
+        font-size: 14px !important;
+    }
+
+    /* REMOVE ADMIN BUTTON BORDER */
+
+    .navbar .navbar-auth .admin-btn {
+        border: none !important;
+        outline: none !important;
+        box-shadow: none !important;
+        border-radius: 0 !important;
+        background: transparent !important;
+
+        color: #e2c36e !important;
+        font-size: 14px !important;
+        padding: 0 !important;
+        height: auto !important;
+    }
+
+    .navbar .navbar-auth .admin-btn:hover {
+        border: none !important;
+        background: transparent !important;
+        color: #f5dfa0 !important;
+        transform: none !important;
+    }
+
+    .navbar .navbar-auth {
+        gap: 17px !important;
+        flex-wrap: nowrap !important;
+    }
+
+    .navbar .navbar-auth .premium-user-name {
+        white-space: nowrap !important;
+        font-size: 14px !important;
+    }
+}
+
+/* HAMBURGER ONLY ON MOBILE */
+
+@media (min-width: 769px) {
+    .navbar .hamburger {
+        display: none !important;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar .hamburger {
+        display: flex !important;
+    }
+}
