@@ -6289,3 +6289,191 @@ body,
 }
 
 
+/* =========================================
+   ARTELLIER - LUXURY NAVBAR SPACING
+========================================= */
+
+@media (min-width: 769px) {
+
+    /* MAIN NAVBAR */
+
+    .navbar {
+        width: 100% !important;
+        height: 78px !important;
+        background: #050505 !important;
+    }
+
+    /* THREE-PART LAYOUT */
+
+    .navbar .navbar-container {
+        width: 100% !important;
+        max-width: 1600px !important;
+        height: 78px !important;
+
+        margin: 0 auto !important;
+
+        padding: 0 4% !important;
+
+        display: grid !important;
+        grid-template-columns: auto minmax(0, 1fr) auto !important;
+        align-items: center !important;
+
+        column-gap: 25px !important;
+    }
+
+    /* LOGO - LEFT SIDE */
+
+    .navbar .navbar-logo {
+        justify-self: start !important;
+        display: flex !important;
+        align-items: center !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    .navbar .logo-link {
+        font-family: "Playfair Display", Georgia, serif !important;
+        font-size: 27px !important;
+        font-weight: 500 !important;
+        letter-spacing: 2.5px !important;
+        color: #d4af57 !important;
+        white-space: nowrap !important;
+    }
+
+    /* NAVIGATION - CENTER */
+
+    .navbar .navbar-menu {
+        position: static !important;
+
+        display: flex !important;
+        flex-direction: row !important;
+        flex-wrap: nowrap !important;
+
+        justify-content: center !important;
+        align-items: center !important;
+
+        gap: clamp(12px, 1.5vw, 21px) !important;
+
+        width: 100% !important;
+        min-width: 0 !important;
+
+        margin: 0 !important;
+        padding: 0 !important;
+
+        background: transparent !important;
+        transform: none !important;
+    }
+
+    .navbar .navbar-menu .nav-btn,
+    .navbar .navbar-menu .nav-link-btn,
+    .navbar .navbar-menu .special-link {
+        display: inline-flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+
+        height: 38px !important;
+        padding: 0 !important;
+        margin: 0 !important;
+
+        font-size: 13.5px !important;
+        line-height: 1 !important;
+        white-space: nowrap !important;
+    }
+
+    .navbar .navbar-menu .special-link {
+        color: #d4af57 !important;
+    }
+
+    /* ADMIN SECTION - RIGHT */
+
+    .navbar .navbar-auth {
+        justify-self: end !important;
+
+        display: flex !important;
+        align-items: center !important;
+        justify-content: flex-end !important;
+
+        gap: 10px !important;
+        margin: 0 !important;
+        padding: 0 !important;
+
+        flex-shrink: 0 !important;
+        white-space: nowrap !important;
+    }
+
+    /* HI ADMIN */
+
+    .navbar .premium-user-name {
+        height: 32px !important;
+        padding: 0 11px !important;
+
+        display: inline-flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+
+        border: 1px solid rgba(212,175,87,0.35) !important;
+        border-radius: 5px !important;
+
+        background: rgba(212,175,87,0.07) !important;
+        color: #e6c66d !important;
+
+        font-size: 12px !important;
+        white-space: nowrap !important;
+    }
+
+    /* ADMIN BUTTON */
+
+    .navbar .navbar-auth .admin-btn {
+        height: 36px !important;
+        min-width: 66px !important;
+
+        padding: 0 13px !important;
+
+        border-radius: 5px !important;
+        border: 1px solid #c6a34f !important;
+
+        background: #17130a !important;
+        color: #e6c775 !important;
+
+        font-size: 12px !important;
+        letter-spacing: 0.3px !important;
+    }
+
+    /* PROFILE */
+
+    .navbar .navbar-auth .cl-avatarBox {
+        width: 32px !important;
+        height: 32px !important;
+        border: 1px solid rgba(212,175,87,0.6) !important;
+    }
+}
+
+/* COMPACT DESKTOP */
+
+@media (min-width: 769px) and (max-width: 1100px) {
+
+    .navbar .navbar-container {
+        padding: 0 3% !important;
+        column-gap: 14px !important;
+    }
+
+    .navbar .logo-link {
+        font-size: 23px !important;
+        letter-spacing: 1.8px !important;
+    }
+
+    .navbar .navbar-menu {
+        gap: 10px !important;
+    }
+
+    .navbar .navbar-menu .nav-btn,
+    .navbar .navbar-menu .nav-link-btn,
+    .navbar .navbar-menu .special-link {
+        font-size: 12px !important;
+    }
+
+    .navbar .navbar-auth {
+        gap: 7px !important;
+    }
+}
+
