@@ -13955,3 +13955,232 @@ body,
     display: none !important;
   }
 }
+
+/* =========================================
+   ARTELLIER — FINAL DESKTOP NAVBAR
+========================================= */
+
+@media (min-width: 769px) {
+
+  .navbar {
+    width: 100% !important;
+    height: 72px !important;
+    min-height: 72px !important;
+    background: #050505 !important;
+    position: relative !important;
+    z-index: 1000 !important;
+  }
+
+  .navbar .navbar-container {
+    width: 100% !important;
+    max-width: 1600px !important;
+    height: 72px !important;
+    min-height: 72px !important;
+
+    margin: 0 auto !important;
+    padding: 0 28px !important;
+
+    display: grid !important;
+    grid-template-columns: 185px minmax(0, 1fr) 165px !important;
+    align-items: center !important;
+    column-gap: 18px !important;
+
+    box-sizing: border-box !important;
+  }
+
+  /* LEFT LOGO */
+  .navbar .navbar-container > .navbar-logo {
+    grid-column: 1 !important;
+    justify-self: start !important;
+    width: 185px !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .navbar .navbar-logo .logo-link {
+    display: block !important;
+    font-size: 27px !important;
+    letter-spacing: 1.8px !important;
+    line-height: 1.2 !important;
+    white-space: nowrap !important;
+    margin: 0 !important;
+  }
+
+  /* CENTER NAVIGATION */
+  .navbar .navbar-container > .navbar-menu {
+    grid-column: 2 !important;
+    justify-self: stretch !important;
+
+    width: 100% !important;
+    min-width: 0 !important;
+    height: 72px !important;
+
+    position: static !important;
+    transform: none !important;
+
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    flex-wrap: nowrap !important;
+
+    gap: 12px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+
+    background: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    overflow: visible !important;
+  }
+
+  .navbar .navbar-menu > .nav-btn,
+  .navbar .navbar-menu > .nav-link-btn,
+  .navbar .navbar-menu > .special-link {
+    display: inline-flex !important;
+    flex: 0 0 auto !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    width: auto !important;
+    min-width: max-content !important;
+    height: 38px !important;
+
+    margin: 0 !important;
+    padding: 4px 0 !important;
+
+    font-family: Georgia, serif !important;
+    font-size: 13px !important;
+    font-weight: 400 !important;
+    letter-spacing: 0 !important;
+    line-height: 1.2 !important;
+    white-space: nowrap !important;
+
+    background: transparent !important;
+    border: 0 !important;
+  }
+
+  .navbar .navbar-menu > .special-link {
+    color: #d4af57 !important;
+  }
+
+  /* HIDE MOBILE AUTH ON DESKTOP */
+  .navbar .navbar-menu > .mobile-auth {
+    display: none !important;
+  }
+
+  /* RIGHT ADMIN + PROFILE */
+  .navbar .navbar-container > .navbar-auth {
+    grid-column: 3 !important;
+    justify-self: end !important;
+
+    width: 165px !important;
+    min-width: 165px !important;
+
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    flex-wrap: nowrap !important;
+
+    gap: 9px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .navbar .navbar-auth .premium-user-name,
+  .navbar .navbar-auth .admin-btn {
+    display: inline-flex !important;
+    align-items: center !important;
+
+    width: auto !important;
+    min-width: max-content !important;
+    height: 34px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    font-size: 12px !important;
+    white-space: nowrap !important;
+    flex-shrink: 0 !important;
+  }
+
+  .navbar .navbar-auth .cl-userButtonBox {
+    display: flex !important;
+    align-items: center !important;
+    flex-shrink: 0 !important;
+    margin: 0 !important;
+  }
+
+  .navbar .navbar-auth .cl-avatarBox {
+    width: 32px !important;
+    height: 32px !important;
+  }
+
+  .navbar .hamburger,
+  .navbar .mobile-overlay {
+    display: none !important;
+  }
+}
+
+/* PREMIUM DESKTOP SIGN UP BUTTON */
+
+@media (min-width: 769px) {
+
+  .navbar .navbar-auth .signup-btn {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    height: 38px !important;
+    min-width: 82px !important;
+    padding: 0 15px !important;
+
+    background: linear-gradient(
+      135deg,
+      #e5c45f,
+      #c9a43b
+    ) !important;
+
+    color: #090909 !important;
+
+    font-family: Georgia, serif !important;
+    font-size: 14px !important;
+    font-weight: 600 !important;
+    letter-spacing: .2px !important;
+    line-height: 1 !important;
+    white-space: nowrap !important;
+
+    border: 1px solid #e2c15b !important;
+    border-radius: 7px !important;
+
+    box-shadow: 0 3px 10px rgba(212,175,55,.16) !important;
+
+    text-decoration: none !important;
+    margin: 0 !important;
+
+    transition:
+      background .25s ease,
+      box-shadow .25s ease,
+      transform .25s ease !important;
+  }
+
+  .navbar .navbar-auth .signup-btn:hover {
+    background: linear-gradient(
+      135deg,
+      #f2d77e,
+      #d9b64e
+    ) !important;
+
+    box-shadow: 0 4px 15px rgba(212,175,55,.3) !important;
+    transform: translateY(-1px) !important;
+  }
+
+  .navbar .navbar-auth .login-btn {
+    font-size: 14px !important;
+    padding: 0 3px !important;
+    white-space: nowrap !important;
+  }
+}
