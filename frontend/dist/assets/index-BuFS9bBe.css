@@ -15975,3 +15975,443 @@ nav.navbar:not(#_) :focus-visible { outline: 2px solid #f3dc9a !important; outli
 }
 
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap');
+
+/* ======================================
+   ARTELLIER - FINAL PREMIUM NAVBAR
+====================================== */
+
+.navbar {
+    position: sticky !important;
+    top: 0;
+    z-index: 9999;
+
+    width: 100%;
+    height: 78px;
+
+    background: rgba(8,8,7,.97);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+
+    border-bottom: 1px solid rgba(212,175,85,.28);
+}
+
+.navbar-container {
+    width: 100%;
+    max-width: 1500px;
+    height: 100%;
+
+    margin: auto;
+    padding: 0 36px;
+
+    display: grid;
+    grid-template-columns: 180px minmax(0,1fr) 145px;
+    align-items: center;
+    gap: 15px;
+}
+
+/* LOGO */
+
+.navbar-logo,
+.logo-link {
+    font-family: "Cormorant Garamond", serif !important;
+    font-size: 30px !important;
+    font-weight: 600;
+    letter-spacing: 3px;
+    color: #dfc27b !important;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+/* DESKTOP MENU */
+
+.navbar-menu {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: clamp(12px, 2vw, 28px);
+
+    margin: 0;
+    padding: 0;
+
+    position: static;
+    width: auto;
+    height: auto;
+
+    background: transparent;
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+}
+
+/* NAVIGATION TYPOGRAPHY */
+
+.navbar-menu a,
+.navbar-menu button,
+.nav-btn,
+.nav-link-btn,
+.special-link {
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: auto;
+    min-width: 0;
+    min-height: 42px;
+
+    padding: 0 2px;
+    margin: 0;
+
+    font-family: "Manrope", sans-serif !important;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: .2px;
+
+    color: #e6e1d7;
+    background: transparent;
+    border: none;
+
+    text-decoration: none;
+    white-space: nowrap;
+
+    cursor: pointer;
+
+    transition: color .3s ease;
+}
+
+/* NO UNDERLINE ANIMATION */
+
+.navbar-menu a::before,
+.navbar-menu a::after,
+.nav-btn::before,
+.nav-btn::after,
+.nav-link-btn::before,
+.nav-link-btn::after,
+.special-link::before,
+.special-link::after {
+    content: none !important;
+    display: none !important;
+}
+
+/* PREMIUM HOVER */
+
+.navbar-menu a:hover,
+.navbar-menu button:hover,
+.nav-btn:hover,
+.nav-link-btn:hover {
+    color: #dfc27b !important;
+}
+
+/* COLLECTION */
+
+.special-link {
+    color: #dfc27b !important;
+}
+
+/* AUTH */
+
+.navbar-auth {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 16px;
+}
+
+.login-btn {
+    font-family: "Manrope", sans-serif !important;
+    font-size: 13px;
+    color: #eee9df;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: color .3s ease;
+}
+
+.login-btn:hover {
+    color: #dfc27b;
+}
+
+.signup-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-width: 90px;
+    height: 40px;
+    padding: 0 14px;
+
+    background: transparent;
+    color: #dfc27b;
+
+    border: 1px solid #c7a75e;
+    border-radius: 2px;
+
+    font-family: "Manrope", sans-serif !important;
+    font-size: 12px;
+    font-weight: 600;
+
+    text-decoration: none;
+    white-space: nowrap;
+
+    transition: all .3s ease;
+}
+
+.signup-btn:hover {
+    background: #d9b967;
+    color: #080807;
+}
+
+/* HAMBURGER */
+
+.hamburger {
+    display: none;
+}
+
+/* MOBILE AUTH */
+
+.mobile-auth {
+    display: none;
+}
+
+/* COMPACT DESKTOP: 100% ZOOM */
+
+@media (min-width: 901px) and (max-width: 1100px) {
+
+    .navbar-container {
+        padding: 0 18px;
+        grid-template-columns: 150px minmax(0,1fr) 125px;
+        gap: 8px;
+    }
+
+    .navbar-logo,
+    .logo-link {
+        font-size: 24px !important;
+        letter-spacing: 2px;
+    }
+
+    .navbar-menu {
+        gap: 12px;
+    }
+
+    .navbar-menu a,
+    .navbar-menu button,
+    .nav-btn,
+    .nav-link-btn,
+    .special-link {
+        font-size: 11px;
+        letter-spacing: 0;
+    }
+
+    .navbar-auth {
+        gap: 9px;
+    }
+
+    .signup-btn {
+        min-width: 78px;
+        padding: 0 8px;
+        font-size: 11px;
+    }
+}
+
+/* MOBILE AND TABLET */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        height: 68px;
+    }
+
+    .navbar-container {
+        display: flex;
+        justify-content: space-between;
+        padding: 0 18px;
+        height: 68px;
+    }
+
+    .navbar-logo,
+    .logo-link {
+        font-size: 25px !important;
+        letter-spacing: 2px;
+    }
+
+    .navbar-auth {
+        display: none !important;
+    }
+
+    .hamburger {
+        display: flex !important;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 5px;
+
+        width: 42px;
+        height: 42px;
+
+        background: transparent;
+        border: 1px solid rgba(212,175,85,.35);
+        border-radius: 3px;
+
+        cursor: pointer;
+        z-index: 10001;
+    }
+
+    .hamburger span {
+        width: 21px;
+        height: 2px;
+        background: #dfc27b;
+        border-radius: 2px;
+    }
+
+    /* MOBILE OVERLAY */
+
+    .mobile-overlay {
+        position: fixed;
+        inset: 0;
+
+        background: rgba(0,0,0,.72);
+        backdrop-filter: blur(8px);
+
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+
+        z-index: 9998;
+        transition: .3s ease;
+    }
+
+    .mobile-overlay.active {
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+    }
+
+    /* MOBILE MENU - MAXIMUM 360PX */
+
+    .navbar-menu {
+        position: fixed !important;
+
+        top: 82px !important;
+        left: 50% !important;
+
+        transform: translateX(-50%) !important;
+
+        width: calc(100vw - 24px) !important;
+        max-width: 360px !important;
+
+        height: auto !important;
+        max-height: calc(100dvh - 100px) !important;
+
+        overflow-y: auto;
+        overflow-x: hidden;
+
+        padding: 20px !important;
+
+        display: none !important;
+
+        flex-direction: column !important;
+        align-items: stretch !important;
+        justify-content: flex-start !important;
+
+        gap: 7px !important;
+
+        background: rgba(10,10,9,.98) !important;
+
+        border: 1px solid rgba(212,175,85,.4);
+        border-radius: 4px;
+
+        box-shadow: 0 20px 55px rgba(0,0,0,.55);
+
+        z-index: 9999;
+
+        opacity: 0;
+        visibility: hidden;
+    }
+
+    .navbar-menu.active {
+        display: flex !important;
+        opacity: 1;
+        visibility: visible;
+    }
+
+    .navbar-menu a,
+    .navbar-menu button,
+    .navbar-menu .nav-btn,
+    .navbar-menu .nav-link-btn,
+    .navbar-menu .special-link {
+
+        display: flex !important;
+
+        width: 100% !important;
+        min-height: 46px !important;
+
+        justify-content: center !important;
+
+        font-size: 14px !important;
+        color: #eee9df !important;
+
+        background: transparent !important;
+        border: none !important;
+        border-radius: 2px !important;
+    }
+
+    .navbar-menu .special-link {
+        color: #dfc27b !important;
+    }
+
+    /* MOBILE LOGIN AND SIGNUP */
+
+    .mobile-auth {
+        display: flex;
+        flex-direction: column;
+        gap: 9px;
+        margin-top: 12px;
+    }
+
+    .mobile-auth .login-btn,
+    .mobile-auth .signup-btn {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        width: 100%;
+        min-height: 45px;
+
+        font-size: 13px;
+        border-radius: 2px;
+    }
+
+    .mobile-auth .login-btn {
+        color: #eee;
+        border: 1px solid rgba(212,175,85,.3);
+    }
+
+    .mobile-auth .signup-btn {
+        background: #d9b967;
+        color: #080807;
+    }
+}
+
+/* VERY SMALL MOBILE */
+
+@media (max-width: 380px) {
+
+    .navbar-container {
+        padding: 0 13px;
+    }
+
+    .navbar-logo,
+    .logo-link {
+        font-size: 22px !important;
+        letter-spacing: 1.5px;
+    }
+
+    .navbar-menu {
+        width: calc(100vw - 20px) !important;
+        max-width: 360px !important;
+        padding: 16px !important;
+    }
+}
