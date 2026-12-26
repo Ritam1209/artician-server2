@@ -15254,3 +15254,370 @@ nav.navbar:not(#_) :focus-visible { outline: 2px solid #f3dc9a !important; outli
         animation-duration: .01ms !important;
     }
 }
+
+/* ==========================================
+   ARTELLIER — REFINED LUXURY NAVBAR V2
+   Desktop 90% and 100% zoom optimisation
+========================================== */
+
+/* Premium typography
+   Add these font imports at the TOP of global.css:
+   Cormorant Garamond: logo
+   Manrope: navigation
+*/
+
+.navbar {
+    --luxury-gold: #d9ba70;
+    --luxury-ivory: #eee9dd;
+    --luxury-black: #080807;
+
+    width: 100% !important;
+    height: 78px !important;
+    min-height: 78px !important;
+
+    position: sticky !important;
+    top: 0 !important;
+    z-index: 99999 !important;
+
+    background: rgba(8, 8, 7, .97) !important;
+
+    backdrop-filter: blur(16px) !important;
+    -webkit-backdrop-filter: blur(16px) !important;
+
+    border-bottom: 1px solid rgba(217,186,112,.25) !important;
+
+    box-shadow: 0 5px 24px rgba(0,0,0,.24) !important;
+}
+
+/* Remove previous decorative line */
+
+.navbar::after {
+    display: none !important;
+}
+
+/* Main layout */
+
+.navbar .navbar-container {
+    width: 100% !important;
+    max-width: 1500px !important;
+
+    height: 100% !important;
+    min-height: 78px !important;
+
+    margin: 0 auto !important;
+    padding: 0 36px !important;
+
+    display: flex !important;
+    flex-direction: row !important;
+
+    align-items: center !important;
+    justify-content: space-between !important;
+
+    gap: 20px !important;
+}
+
+/* LOGO */
+
+.navbar .navbar-logo {
+    flex: 0 0 auto !important;
+    display: flex !important;
+    align-items: center !important;
+}
+
+.navbar .logo-link {
+    font-family: "Cormorant Garamond", Georgia, serif !important;
+
+    font-size: 31px !important;
+    font-weight: 600 !important;
+
+    letter-spacing: 4px !important;
+
+    color: #e4c77f !important;
+
+    text-decoration: none !important;
+    white-space: nowrap !important;
+
+    transition: color .3s ease !important;
+}
+
+.navbar .logo-link:hover {
+    color: #fff3cf !important;
+}
+
+/* NAVIGATION — ALWAYS HORIZONTAL */
+
+.navbar .navbar-menu {
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    gap: clamp(12px, 1.8vw, 27px) !important;
+
+    position: static !important;
+
+    width: auto !important;
+    height: auto !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    background: transparent !important;
+
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: none !important;
+}
+
+/* MENU TYPOGRAPHY */
+
+.navbar .navbar-menu a,
+.navbar .navbar-menu .nav-btn,
+.navbar .navbar-menu .nav-link-btn,
+.navbar .navbar-menu .special-link {
+
+    position: relative !important;
+
+    display: inline-flex !important;
+
+    flex: 0 0 auto !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    width: auto !important;
+    min-width: 0 !important;
+
+    height: 42px !important;
+    min-height: 42px !important;
+
+    padding: 0 1px !important;
+    margin: 0 !important;
+
+    font-family: "Manrope", sans-serif !important;
+
+    font-size: 13px !important;
+    font-weight: 500 !important;
+
+    letter-spacing: .35px !important;
+
+    line-height: 1 !important;
+
+    color: #dedbd2 !important;
+
+    background: transparent !important;
+    border: none !important;
+
+    text-decoration: none !important;
+    white-space: nowrap !important;
+
+    transform: none !important;
+
+    transition:
+        color .3s ease,
+        opacity .3s ease !important;
+}
+
+/* REMOVE ALL OLD UNDERLINE ANIMATIONS */
+
+.navbar .navbar-menu a::before,
+.navbar .navbar-menu a::after,
+.navbar .navbar-menu .nav-btn::before,
+.navbar .navbar-menu .nav-btn::after,
+.navbar .navbar-menu .nav-link-btn::before,
+.navbar .navbar-menu .nav-link-btn::after,
+.navbar .navbar-menu .special-link::before,
+.navbar .navbar-menu .special-link::after {
+
+    content: none !important;
+    display: none !important;
+}
+
+/* Elegant hover */
+
+.navbar .navbar-menu a:hover,
+.navbar .navbar-menu .nav-btn:hover,
+.navbar .navbar-menu .nav-link-btn:hover,
+.navbar .navbar-menu .special-link:hover {
+
+    color: #e5c77d !important;
+    opacity: 1 !important;
+
+    transform: none !important;
+}
+
+/* Collection highlight */
+
+.navbar .navbar-menu .special-link {
+    color: #d9ba70 !important;
+}
+
+/* AUTH SECTION */
+
+.navbar .navbar-auth {
+
+    display: flex !important;
+    flex-direction: row !important;
+
+    flex: 0 0 auto !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    gap: 18px !important;
+
+    margin: 0 !important;
+}
+
+/* LOGIN */
+
+.navbar .navbar-auth .login-btn {
+
+    display: inline-flex !important;
+    align-items: center !important;
+
+    height: 40px !important;
+
+    padding: 0 3px !important;
+
+    font-family: "Manrope", sans-serif !important;
+    font-size: 13px !important;
+    font-weight: 500 !important;
+
+    color: #e8e4da !important;
+
+    text-decoration: none !important;
+    white-space: nowrap !important;
+
+    transition: color .3s ease !important;
+}
+
+.navbar .navbar-auth .login-btn:hover {
+    color: #e5c77d !important;
+}
+
+/* SIGN UP */
+
+.navbar .navbar-auth .signup-btn {
+
+    min-width: 100px !important;
+    height: 41px !important;
+
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    padding: 0 18px !important;
+
+    background: transparent !important;
+
+    border: 1px solid rgba(217,186,112,.8) !important;
+    border-radius: 2px !important;
+
+    color: #e5c77d !important;
+
+    font-family: "Manrope", sans-serif !important;
+    font-size: 12px !important;
+    font-weight: 600 !important;
+
+    letter-spacing: .6px !important;
+
+    text-decoration: none !important;
+    white-space: nowrap !important;
+
+    box-shadow: none !important;
+
+    transition: all .3s ease !important;
+}
+
+.navbar .navbar-auth .signup-btn:hover {
+
+    background: #d9ba70 !important;
+    color: #090807 !important;
+
+    border-color: #d9ba70 !important;
+
+    transform: translateY(-1px) !important;
+
+    box-shadow: 0 5px 16px rgba(217,186,112,.18) !important;
+}
+
+/* 100% ZOOM — NORMAL DESKTOP WIDTH */
+
+@media (min-width: 769px) and (max-width: 1200px) {
+
+    .navbar .navbar-container {
+        padding: 0 20px !important;
+        gap: 12px !important;
+    }
+
+    .navbar .logo-link {
+        font-size: 25px !important;
+        letter-spacing: 2.5px !important;
+    }
+
+    .navbar .navbar-menu {
+        gap: clamp(10px, 1.35vw, 16px) !important;
+    }
+
+    .navbar .navbar-menu a,
+    .navbar .navbar-menu .nav-btn,
+    .navbar .navbar-menu .nav-link-btn,
+    .navbar .navbar-menu .special-link {
+        font-size: 12px !important;
+        letter-spacing: 0 !important;
+    }
+
+    .navbar .navbar-auth {
+        gap: 10px !important;
+    }
+
+    .navbar .navbar-auth .signup-btn {
+        min-width: 88px !important;
+        padding: 0 11px !important;
+        font-size: 11px !important;
+    }
+}
+
+/* LARGE DESKTOP */
+
+@media (min-width: 1201px) {
+
+    .navbar .navbar-container {
+        padding: 0 5% !important;
+    }
+
+    .navbar .navbar-menu {
+        gap: 30px !important;
+    }
+}
+
+/* MOBILE — PRESERVE HAMBURGER */
+
+@media (max-width: 360px) {
+
+    .navbar {
+        height: 68px !important;
+        min-height: 68px !important;
+    }
+
+    .navbar .navbar-container {
+        height: 68px !important;
+        min-height: 68px !important;
+        padding: 0 18px !important;
+    }
+
+    .navbar .logo-link {
+        font-size: 24px !important;
+        letter-spacing: 2px !important;
+    }
+
+    .navbar .navbar-auth {
+        display: none !important;
+    }
+}
