@@ -14184,3 +14184,155 @@ body,
     white-space: nowrap !important;
   }
 }
+/* ARTELLIER navbar.
+   The @layer wrapper matters: !important inside a layer beats the
+   unlayered !important rules already in global.css. */
+@layer artnav {
+
+  /* 1. Wipe every old navbar style */
+  :where(.navbar, .navbar.scrolled, .navbar-container, .navbar-logo, .logo-link,
+    .navbar-menu, .navbar-menu.active, .nav-btn, .nav-link-btn, .special-link,
+    .navbar-auth, .login-btn, .signup-btn, .navbar .admin-btn, .mobile-auth .admin-btn,
+    .navbar .user-greeting, .navbar .premium-user-name, .hamburger, .hamburger span,
+    .mobile-overlay, .mobile-auth, .mobile-profile),
+  :where(.navbar, .navbar-menu, .nav-btn, .nav-link-btn, .special-link,
+    .login-btn, .signup-btn, .admin-btn, .logo-link)::before,
+  :where(.navbar, .navbar-menu, .nav-btn, .nav-link-btn, .special-link,
+    .login-btn, .signup-btn, .admin-btn, .logo-link)::after {
+    all: revert !important;
+  }
+
+  .navbar, .navbar *, .navbar *::before, .navbar *::after { box-sizing: border-box !important; }
+
+  body { padding-top: 0 !important; margin: 0 !important; }
+  .page-hero.interior-hero { margin-top: 0 !important; }
+
+  /* 2. Bar */
+  .navbar {
+    --gold: #d6b25a;
+    --gold-light: #f3dc9a;
+    --ivory: #ece6d8;
+    --black: #070605;
+    position: sticky !important; top: 0 !important; z-index: 10000 !important;
+    width: 100% !important; height: 84px !important;
+    background: var(--black) !important;
+  }
+  .navbar::after {
+    content: "" !important; position: absolute !important;
+    left: 0 !important; right: 0 !important; bottom: 0 !important; height: 1px !important;
+    background: linear-gradient(90deg, transparent, var(--gold) 50%, transparent) !important;
+  }
+  .navbar-container {
+    max-width: 1440px !important; height: 100% !important; margin: 0 auto !important;
+    padding: 0 40px !important;
+    display: flex !important; align-items: center !important; gap: 32px !important;
+  }
+
+  .navbar-logo { flex: none !important; }
+  .logo-link {
+    font: 500 28px/1 "Playfair Display", Georgia, serif !important;
+    letter-spacing: .16em !important; text-decoration: none !important; white-space: nowrap !important;
+    color: var(--gold-light) !important;
+  }
+
+  /* 3. Links */
+  .navbar-menu {
+    flex: 1 !important; display: flex !important; justify-content: center !important;
+    align-items: center !important; gap: clamp(20px, 2.2vw, 34px) !important;
+  }
+  .nav-btn, .nav-link-btn, .special-link {
+    position: relative !important; display: inline-block !important;
+    padding: 10px 0 !important; margin: 0 !important;
+    background: none !important; border: 0 !important; cursor: pointer !important;
+    font: 400 14px/1.4 Inter, system-ui, sans-serif !important;
+    letter-spacing: .03em !important; white-space: nowrap !important; text-decoration: none !important;
+    color: var(--ivory) !important; transition: color .25s !important;
+  }
+  .special-link { color: var(--gold) !important; }
+  .nav-btn::after, .nav-link-btn::after, .special-link::after {
+    content: "" !important; position: absolute !important;
+    left: 0 !important; right: 0 !important; bottom: 2px !important; height: 1px !important;
+    background: var(--gold) !important;
+    transform: scaleX(0) !important; transition: transform .3s ease !important;
+  }
+  :is(.nav-btn, .nav-link-btn, .special-link):hover,
+  :is(.nav-btn, .nav-link-btn).active,
+  .special-link.active-special { color: var(--gold-light) !important; }
+  :is(.nav-btn, .nav-link-btn, .special-link):hover::after,
+  :is(.nav-btn, .nav-link-btn).active::after,
+  .special-link.active-special::after { transform: scaleX(1) !important; }
+
+  /* 4. Login, sign up, admin */
+  .navbar-auth { flex: none !important; display: flex !important; align-items: center !important; gap: 18px !important; }
+  .login-btn, .signup-btn, .navbar .admin-btn {
+    display: inline-flex !important; align-items: center !important; justify-content: center !important;
+    height: 40px !important; padding: 0 4px !important;
+    background: none !important; border: 1px solid transparent !important; border-radius: 2px !important;
+    font: 500 14px/1 Inter, system-ui, sans-serif !important;
+    color: var(--ivory) !important; text-decoration: none !important; white-space: nowrap !important;
+    cursor: pointer !important; transition: background .25s, color .25s !important;
+  }
+  .login-btn:hover { color: var(--gold-light) !important; }
+  .signup-btn, .navbar .admin-btn {
+    padding: 0 22px !important; border-color: var(--gold) !important; color: var(--gold-light) !important;
+  }
+  .signup-btn:hover, .navbar .admin-btn:hover { background: var(--gold) !important; color: var(--black) !important; }
+  .navbar .user-greeting, .navbar .premium-user-name {
+    font: italic 400 15px/1 "Playfair Display", Georgia, serif !important;
+    color: var(--gold) !important; white-space: nowrap !important;
+  }
+  .navbar .cl-avatarBox, .navbar .cl-userButtonAvatarBox {
+    width: 36px !important; height: 36px !important; border: 1px solid var(--gold) !important;
+  }
+
+  .navbar :focus-visible { outline: 2px solid var(--gold-light) !important; outline-offset: 3px !important; }
+
+  .hamburger, .mobile-overlay, .mobile-auth { display: none !important; }
+
+  /* 5. Mobile and tablet */
+  @media (max-width: 1100px) {
+    .navbar { height: 68px !important; }
+    .navbar-container { padding: 0 18px !important; justify-content: space-between !important; }
+    .logo-link { font-size: 22px !important; }
+    .navbar-auth { display: none !important; }
+
+    .hamburger {
+      display: flex !important; flex-direction: column !important;
+      align-items: center !important; justify-content: center !important; gap: 6px !important;
+      width: 44px !important; height: 44px !important; padding: 0 !important;
+      background: none !important; border: 0 !important; cursor: pointer !important;
+    }
+    .hamburger span {
+      width: 24px !important; height: 1.5px !important;
+      background: var(--gold-light) !important; transition: transform .3s, opacity .2s !important;
+    }
+    .hamburger.active span:nth-child(1) { transform: translateY(7.5px) rotate(45deg) !important; }
+    .hamburger.active span:nth-child(2) { opacity: 0 !important; }
+    .hamburger.active span:nth-child(3) { transform: translateY(-7.5px) rotate(-45deg) !important; }
+
+    .navbar-menu {
+      position: absolute !important; top: 100% !important; left: 0 !important; right: 0 !important;
+      flex-direction: column !important; align-items: stretch !important; justify-content: flex-start !important;
+      gap: 0 !important; max-height: calc(100dvh - 68px) !important; overflow-y: auto !important;
+      padding: 8px 24px 24px !important;
+      background: var(--black) !important; border-bottom: 1px solid var(--gold) !important;
+      visibility: hidden !important; opacity: 0 !important; transform: translateY(-8px) !important;
+      transition: opacity .25s, transform .25s, visibility .25s !important;
+    }
+    .navbar-menu.active { visibility: visible !important; opacity: 1 !important; transform: none !important; }
+    .nav-btn, .nav-link-btn, .special-link {
+      flex: none !important; text-align: left !important; font-size: 16px !important; padding: 15px 0 !important;
+      border-bottom: 1px solid rgba(214, 178, 90, .16) !important;
+    }
+    .mobile-auth {
+      display: flex !important; flex-wrap: wrap !important; align-items: center !important;
+      justify-content: space-between !important; gap: 12px !important; padding-top: 20px !important;
+    }
+    .mobile-auth .login-btn, .mobile-auth .signup-btn { flex: 1 !important; height: 46px !important; }
+    .mobile-auth .login-btn { border-color: rgba(214, 178, 90, .35) !important; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .navbar *, .navbar *::after { transition: none !important; }
+  }
+}
