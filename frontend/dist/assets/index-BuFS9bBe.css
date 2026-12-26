@@ -14902,3 +14902,355 @@ nav.navbar:not(#_) :focus-visible { outline: 2px solid #f3dc9a !important; outli
 @keyframes art-shine { from { --art-x: 100%; } to { --art-x: -66.67%; } }
 @keyframes art-line { from { --art-x: 0%; } to { --art-x: -200%; } }
 @media (prefers-reduced-motion: reduce) { nav.navbar:not(#_), nav.navbar:not(#_)::after, nav.navbar:not(#_) * { animation: none !important; transition: none !important; } }
+
+/* =========================================
+   ARTELLIER — PREMIUM LUXURY NAVBAR
+   Add at the VERY END of global.css
+========================================= */
+
+.navbar {
+    --nav-gold: #d6b45e;
+    --nav-gold-light: #f4dfa0;
+    --nav-black: #080807;
+
+    position: sticky !important;
+    top: 0 !important;
+    z-index: 99999 !important;
+
+    width: 100% !important;
+    height: 82px !important;
+    min-height: 82px !important;
+
+    background: rgba(8, 8, 7, 0.94) !important;
+    backdrop-filter: blur(18px) !important;
+    -webkit-backdrop-filter: blur(18px) !important;
+
+    border-bottom: 1px solid rgba(214, 180, 94, 0.35) !important;
+
+    box-shadow: 0 8px 30px rgba(0,0,0,0.28) !important;
+
+    transition: background .35s ease,
+                box-shadow .35s ease !important;
+}
+
+/* Gold accent line */
+
+.navbar::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 10%;
+    width: 80%;
+    height: 1px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        var(--nav-gold),
+        transparent
+    );
+}
+
+/* Main container */
+
+.navbar .navbar-container {
+    max-width: 1500px !important;
+    height: 100% !important;
+
+    margin: 0 auto !important;
+    padding: 0 5% !important;
+
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+
+    gap: 35px !important;
+}
+
+/* Premium logo */
+
+.navbar .navbar-logo {
+    flex: 0 0 auto !important;
+    display: flex !important;
+    align-items: center !important;
+}
+
+.navbar .logo-link {
+    font-family: "Playfair Display", Georgia, serif !important;
+    font-size: 27px !important;
+    font-weight: 600 !important;
+    letter-spacing: 4px !important;
+
+    color: var(--nav-gold-light) !important;
+    text-decoration: none !important;
+    white-space: nowrap !important;
+
+    transition: all .35s ease !important;
+}
+
+.navbar .logo-link:hover {
+    color: #fff !important;
+    text-shadow: 0 0 18px rgba(214,180,94,.45);
+}
+
+/* Horizontal navigation */
+
+.navbar .navbar-menu {
+    flex: 1 1 auto !important;
+
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+
+    justify-content: center !important;
+    align-items: center !important;
+
+    gap: clamp(20px, 3vw, 42px) !important;
+
+    position: static !important;
+    width: auto !important;
+    height: auto !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    background: transparent !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: none !important;
+}
+
+/* Navigation links */
+
+.navbar .navbar-menu a,
+.navbar .navbar-menu .nav-btn,
+.navbar .navbar-menu .nav-link-btn,
+.navbar .navbar-menu .special-link {
+    position: relative !important;
+
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    width: auto !important;
+    min-height: 40px !important;
+    height: 40px !important;
+
+    padding: 0 2px !important;
+    margin: 0 !important;
+
+    background: transparent !important;
+    border: none !important;
+
+    color: #e8e4db !important;
+
+    font-family: "Inter", sans-serif !important;
+    font-size: 14px !important;
+    font-weight: 400 !important;
+    letter-spacing: .7px !important;
+
+    text-decoration: none !important;
+    white-space: nowrap !important;
+
+    cursor: pointer !important;
+
+    transition: color .3s ease,
+                transform .3s ease !important;
+}
+
+/* Elegant animated underline */
+
+.navbar .navbar-menu a::after,
+.navbar .navbar-menu .nav-btn::after,
+.navbar .navbar-menu .nav-link-btn::after,
+.navbar .navbar-menu .special-link::after {
+    content: "" !important;
+
+    position: absolute !important;
+    left: 50% !important;
+    bottom: 2px !important;
+
+    width: 0 !important;
+    height: 1px !important;
+
+    background: linear-gradient(
+        90deg,
+        var(--nav-gold),
+        var(--nav-gold-light)
+    ) !important;
+
+    transform: translateX(-50%) !important;
+    transition: width .35s ease !important;
+}
+
+.navbar .navbar-menu a:hover,
+.navbar .navbar-menu .nav-btn:hover,
+.navbar .navbar-menu .nav-link-btn:hover {
+    color: var(--nav-gold-light) !important;
+    transform: translateY(-2px) !important;
+}
+
+.navbar .navbar-menu a:hover::after,
+.navbar .navbar-menu .nav-btn:hover::after,
+.navbar .navbar-menu .nav-link-btn:hover::after,
+.navbar .navbar-menu .special-link:hover::after {
+    width: 100% !important;
+}
+
+/* Collection highlight */
+
+.navbar .navbar-menu .special-link {
+    color: var(--nav-gold) !important;
+}
+
+/* Login and Sign Up */
+
+.navbar .navbar-auth {
+    flex: 0 0 auto !important;
+
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+
+    gap: 22px !important;
+}
+
+.navbar .navbar-auth .login-btn {
+    display: inline-flex !important;
+    align-items: center !important;
+
+    color: #eee !important;
+    font-family: "Inter", sans-serif !important;
+    font-size: 14px !important;
+    text-decoration: none !important;
+
+    transition: color .3s ease !important;
+}
+
+.navbar .navbar-auth .login-btn:hover {
+    color: var(--nav-gold-light) !important;
+}
+
+/* Luxury gold Sign Up button */
+
+.navbar .navbar-auth .signup-btn {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    min-width: 112px !important;
+    height: 43px !important;
+
+    padding: 0 22px !important;
+
+    background: linear-gradient(
+        135deg,
+        #c6a34e,
+        #f0d88e,
+        #c19a43
+    ) !important;
+
+    color: #111 !important;
+
+    border: 1px solid rgba(244,223,160,.8) !important;
+    border-radius: 3px !important;
+
+    font-family: "Inter", sans-serif !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    letter-spacing: .7px !important;
+
+    text-decoration: none !important;
+
+    box-shadow: 0 4px 15px rgba(214,180,94,.16) !important;
+
+    transition: all .35s ease !important;
+}
+
+.navbar .navbar-auth .signup-btn:hover {
+    background: linear-gradient(
+        135deg,
+        #f4dfa0,
+        #fff0bd
+    ) !important;
+
+    transform: translateY(-3px) !important;
+
+    box-shadow: 0 9px 25px rgba(214,180,94,.3) !important;
+}
+
+/* Tablet */
+
+@media (min-width: 769px) and (max-width: 1100px) {
+    .navbar .navbar-container {
+        padding: 0 3% !important;
+        gap: 18px !important;
+    }
+
+    .navbar .logo-link {
+        font-size: 22px !important;
+        letter-spacing: 2px !important;
+    }
+
+    .navbar .navbar-menu {
+        gap: 16px !important;
+    }
+
+    .navbar .navbar-menu a,
+    .navbar .navbar-menu .nav-btn,
+    .navbar .navbar-menu .nav-link-btn,
+    .navbar .navbar-menu .special-link {
+        font-size: 12px !important;
+    }
+
+    .navbar .navbar-auth {
+        gap: 12px !important;
+    }
+
+    .navbar .navbar-auth .signup-btn {
+        min-width: 90px !important;
+        padding: 0 12px !important;
+    }
+}
+
+/* Mobile — keep existing hamburger functionality */
+
+@media (max-width: 768px) {
+    .navbar {
+        height: 68px !important;
+        min-height: 68px !important;
+    }
+
+    .navbar .navbar-container {
+        height: 68px !important;
+        min-height: 68px !important;
+        padding: 0 18px !important;
+        gap: 10px !important;
+    }
+
+    .navbar .logo-link {
+        font-size: 22px !important;
+        letter-spacing: 2px !important;
+    }
+
+    .navbar .navbar-auth {
+        display: none !important;
+    }
+
+    .navbar .navbar-menu {
+        gap: 8px !important;
+    }
+}
+
+/* Smooth motion accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+    .navbar,
+    .navbar *,
+    .navbar *::before,
+    .navbar *::after {
+        transition-duration: .01ms !important;
+        animation-duration: .01ms !important;
+    }
+}
