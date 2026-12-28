@@ -17118,3 +17118,259 @@ nav.navbar:not(#_) :focus-visible { outline: 2px solid #f3dc9a !important; outli
 @property --lux-x { syntax: "<percentage>"; inherits: false; initial-value: 0%; }
 @keyframes lux-shine { from { --lux-x: 100%; } to { --lux-x: -50%; } }
 @keyframes lux-reveal { from { clip-path: inset(0 0 100% 0); } to { clip-path: inset(0 0 0 0); } }
+/* ARTELLIER FINAL NAVBAR: paste at the very END of global.css.
+   It must stay inside @layer artnav, otherwise your older layered rules win. */
+@layer artnav {
+
+  /* No underlines, side shapes or moving lines, at any screen size */
+  nav.navbar:not(#_):not(#__) :is(.navbar-logo, .logo-link, .navbar-menu, .nav-btn,
+    .nav-link-btn, .special-link, .login-btn, .signup-btn)::before,
+  nav.navbar:not(#_):not(#__) :is(.navbar-logo, .logo-link, .navbar-menu, .nav-btn,
+    .nav-link-btn, .special-link, .login-btn, .signup-btn)::after,
+  nav.navbar:not(#_):not(#__)::before,
+  nav.navbar:not(#_):not(#__)::after {
+    content: none !important;
+    display: none !important;
+  }
+  nav.navbar:not(#_):not(#__) :is(a, button) { text-decoration: none !important; }
+
+  /* Desktop: one clean row */
+  @media (min-width: 901px) {
+    nav.navbar:not(#_):not(#__) {
+      height: 80px !important;
+      background: #070605 !important;
+      border: 0 !important;
+      border-bottom: 1px solid rgba(214,178,90,.35) !important;
+      box-shadow: 0 8px 24px rgba(0,0,0,.25) !important;
+      animation: none !important;
+      translate: none !important;
+    }
+    nav.navbar:not(#_):not(#__) .navbar-container {
+      display: flex !important;
+      flex-wrap: nowrap !important;
+      align-items: center !important;
+      justify-content: space-between !important;
+      width: 100% !important;
+      max-width: 1440px !important;
+      height: 79px !important;
+      min-height: 0 !important;
+      margin: 0 auto !important;
+      padding: 0 clamp(24px, 3vw, 48px) !important;
+      gap: 20px !important;
+    }
+    nav.navbar:not(#_):not(#__) .navbar-logo { flex: none !important; margin: 0 !important; }
+    nav.navbar:not(#_):not(#__) .logo-link {
+      font: 500 clamp(22px, 2.2vw, 28px)/1.2 "Playfair Display", Georgia, serif !important;
+      letter-spacing: .14em !important;
+      white-space: nowrap !important;
+      background: none !important;
+      color: #e3c677 !important;
+      -webkit-text-fill-color: #e3c677 !important;
+      text-shadow: none !important;
+      animation: none !important;
+    }
+    nav.navbar:not(#_):not(#__) .navbar-menu {
+      order: 0 !important;
+      display: flex !important;
+      flex: 1 1 auto !important;
+      flex-wrap: nowrap !important;
+      justify-content: center !important;
+      align-items: center !important;
+      gap: clamp(2px, .8vw, 14px) !important;
+      min-width: 0 !important;
+    }
+    nav.navbar:not(#_):not(#__) .navbar-menu :is(.nav-btn, .nav-link-btn, .special-link) {
+      height: 40px !important;
+      margin: 0 !important;
+      padding: 0 9px !important;
+      background: none !important;
+      border: 0 !important;
+      border-radius: 0 !important;
+      box-shadow: none !important;
+      font: 500 14px/40px Inter, system-ui, sans-serif !important;
+      letter-spacing: .02em !important;
+      color: #e9e4d8 !important;
+      transform: none !important;
+      translate: none !important;
+      animation: none !important;
+      transition: color .2s !important;
+    }
+    nav.navbar:not(#_):not(#__) .navbar-menu .special-link,
+    nav.navbar:not(#_):not(#__) .navbar-menu :is(.nav-btn, .nav-link-btn, .special-link):is(:hover, .active, .active-special) {
+      color: #e3c677 !important;
+    }
+    nav.navbar:not(#_):not(#__) .navbar-menu .mobile-auth { display: none !important; }
+    nav.navbar:not(#_):not(#__) .navbar-auth {
+      display: flex !important;
+      flex: none !important;
+      align-items: center !important;
+      gap: 16px !important;
+      margin: 0 !important;
+      animation: none !important;
+      translate: none !important;
+    }
+    nav.navbar:not(#_):not(#__) :is(.login-btn, .signup-btn, .admin-btn) {
+      height: 40px !important;
+      min-height: 0 !important;
+      font: 600 14px/1 Inter, system-ui, sans-serif !important;
+      border-radius: 4px !important;
+      transform: none !important;
+    }
+    nav.navbar:not(#_):not(#__) .login-btn {
+      padding: 0 4px !important;
+      background: none !important;
+      border: 0 !important;
+      color: #f4efe3 !important;
+    }
+    nav.navbar:not(#_):not(#__) :is(.signup-btn, .admin-btn) {
+      padding: 0 20px !important;
+      background: linear-gradient(135deg, #cfa94f, #f0d98f) !important;
+      border: 0 !important;
+      color: #15100a !important;
+      box-shadow: none !important;
+      transition: filter .2s !important;
+    }
+    nav.navbar:not(#_):not(#__) :is(.signup-btn, .admin-btn):hover { filter: brightness(1.1) !important; }
+  }
+
+  /* Desktop: cancel the old dropdown menu (it was still active up to 1100px) */
+  @media (min-width: 901px) {
+    nav.navbar:not(#_):not(#__) .navbar-menu {
+      position: static !important;
+      inset: auto !important;
+      flex-direction: row !important;
+      width: auto !important;
+      height: auto !important;
+      max-height: none !important;
+      margin: 0 !important;
+      padding: 0 !important;
+      overflow: visible !important;
+      background: none !important;
+      border: 0 !important;
+      box-shadow: none !important;
+      visibility: visible !important;
+      opacity: 1 !important;
+      transform: none !important;
+    }
+    nav.navbar:not(#_):not(#__) .navbar-menu :is(.nav-btn, .nav-link-btn, .special-link) {
+      display: inline-block !important;
+      flex: none !important;
+      width: auto !important;
+      text-align: center !important;
+      white-space: nowrap !important;
+    }
+    nav.navbar:not(#_):not(#__) :is(.hamburger, .mobile-overlay, .mobile-auth) { display: none !important; }
+  }
+
+  /* Smaller laptops: hide the greeting so everything stays on one row */
+  @media (min-width: 901px) and (max-width: 1200px) {
+    nav.navbar:not(#_):not(#__) :is(.user-greeting, .premium-user-name) { display: none !important; }
+  }
+}
+
+/* ===== STICKY + PREMIUM ANIMATION (keep below the block above) ===== */
+@layer artnav {
+  /* overflow hidden on these breaks sticky; clip does not */
+  html:not(#_), html:not(#_) body, body:not(#_) #root { overflow-x: clip !important; overflow-y: visible !important; }
+
+  nav.navbar:not(#_):not(#__) {
+    position: sticky !important;
+    top: 0 !important;
+    z-index: 100000 !important;
+    animation: lux-reveal .7s ease backwards !important;
+    transition: box-shadow .35s !important;
+  }
+  nav.navbar:not(#_):not(#__).scrolled { box-shadow: 0 14px 34px rgba(0,0,0,.55) !important; }
+
+  /* Gold light passing across the logo */
+  nav.navbar:not(#_):not(#__) .logo-link {
+    background-image: linear-gradient(100deg, #d6b25a 40%, #fff6d8 50%, #d6b25a 60%) !important;
+    background-size: 250% 100% !important;
+    background-position: var(--lux-x) 0 !important;
+    -webkit-background-clip: text !important;
+    background-clip: text !important;
+    color: transparent !important;
+    -webkit-text-fill-color: transparent !important;
+    animation: lux-shine 6s linear infinite !important;
+  }
+
+  /* Links appear one by one */
+  nav.navbar:not(#_):not(#__) .navbar-menu > :is(.nav-btn, .nav-link-btn, .special-link) {
+    border-radius: 999px !important;
+    animation: lux-reveal .5s ease var(--lux-d, .2s) backwards !important;
+    transition: color .25s, background-color .25s, box-shadow .25s !important;
+  }
+  nav.navbar:not(#_):not(#__) .navbar-menu > :nth-child(2) { --lux-d: .28s; }
+  nav.navbar:not(#_):not(#__) .navbar-menu > :nth-child(3) { --lux-d: .36s; }
+  nav.navbar:not(#_):not(#__) .navbar-menu > :nth-child(4) { --lux-d: .44s; }
+  nav.navbar:not(#_):not(#__) .navbar-menu > :nth-child(5) { --lux-d: .52s; }
+  nav.navbar:not(#_):not(#__) .navbar-menu > :nth-child(6) { --lux-d: .60s; }
+
+  /* Soft gold pill on hover and current page, no underline */
+  nav.navbar:not(#_):not(#__) .navbar-menu > :is(.nav-btn, .nav-link-btn, .special-link):is(:hover, .active, .active-special) {
+    color: #f6e2a6 !important;
+    background-color: rgba(214,178,90,.13) !important;
+    box-shadow: inset 0 0 0 1px rgba(214,178,90,.35) !important;
+  }
+
+  /* Shine sweep on the gold button */
+  nav.navbar:not(#_):not(#__) .navbar-auth :is(.signup-btn, .admin-btn) {
+    background-image: linear-gradient(110deg, #cfa94f 40%, #fff3c9 50%, #cfa94f 60%) !important;
+    background-size: 300% 100% !important;
+    background-position: var(--lux-x) 0 !important;
+    animation: lux-shine 4s linear infinite !important;
+  }
+
+  /* Slimmer bar after scrolling */
+  @media (min-width: 901px) {
+    nav.navbar:not(#_):not(#__), nav.navbar:not(#_):not(#__) .navbar-container { transition: height .3s, box-shadow .3s !important; }
+    nav.navbar:not(#_):not(#__).scrolled { height: 68px !important; }
+    nav.navbar:not(#_):not(#__).scrolled .navbar-container { height: 67px !important; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    nav.navbar:not(#_):not(#__), nav.navbar:not(#_):not(#__) * { animation: none !important; transition: none !important; }
+  }
+}
+@property --lux-x { syntax: "<percentage>"; inherits: false; initial-value: 0%; }
+@keyframes lux-shine { from { --lux-x: 100%; } to { --lux-x: -50%; } }
+@keyframes lux-reveal { from { clip-path: inset(0 0 100% 0); } to { clip-path: inset(0 0 0 0); } }
+
+/* ===== PREMIUM MOBILE NAVBAR (keep at the very bottom) ===== */
+@layer artnav {
+  @media (max-width: 900px) {
+    nav.navbar:not(#_):not(#__) { height: 68px !important; min-height: 68px !important; padding: 0 !important; background: #080706 !important; border: 0 !important; border-bottom: 1px solid rgba(214,178,90,.35) !important; translate: none !important; }
+    nav.navbar:not(#_):not(#__) .navbar-container { display: flex !important; flex-wrap: nowrap !important; align-items: center !important; justify-content: space-between !important; height: 67px !important; min-height: 0 !important; padding: 0 18px !important; gap: 12px !important; }
+    nav.navbar:not(#_):not(#__) .logo-link { font: 500 23px/1.2 "Playfair Display", Georgia, serif !important; letter-spacing: .18em !important; }
+    nav.navbar:not(#_):not(#__) :is(.navbar-container > .navbar-auth, .mobile-overlay) { display: none !important; }
+
+    nav.navbar:not(#_):not(#__) .hamburger { display: flex !important; flex-direction: column !important; align-items: center !important; justify-content: center !important; gap: 5px !important; width: 44px !important; height: 44px !important; min-width: 44px !important; margin: 0 !important; padding: 0 !important; background: rgba(214,178,90,.07) !important; border: 1px solid rgba(214,178,90,.4) !important; border-radius: 50% !important; box-shadow: none !important; cursor: pointer !important; }
+    nav.navbar:not(#_):not(#__) .hamburger span { position: static !important; width: 18px !important; height: 1.5px !important; margin: 0 !important; background: #f0d992 !important; transform: none !important; transition: transform .3s, opacity .2s !important; }
+    nav.navbar:not(#_):not(#__) .hamburger.active span:nth-child(1) { transform: translateY(6.5px) rotate(45deg) !important; }
+    nav.navbar:not(#_):not(#__) .hamburger.active span:nth-child(2) { opacity: 0 !important; }
+    nav.navbar:not(#_):not(#__) .hamburger.active span:nth-child(3) { transform: translateY(-6.5px) rotate(-45deg) !important; }
+
+    nav.navbar:not(#_):not(#__) .navbar-menu { position: absolute !important; inset: 100% 0 auto 0 !important; display: flex !important; flex-direction: column !important; flex-wrap: nowrap !important; align-items: stretch !important; justify-content: flex-start !important; gap: 4px !important; width: 100% !important; height: calc(100dvh - 68px) !important; max-height: none !important; margin: 0 !important; padding: 18px 18px 28px !important; overflow-y: auto !important; background: radial-gradient(circle at 100% 0, #241c0d, #080706 60%) !important; border: 0 !important; border-radius: 0 !important; box-shadow: none !important; visibility: hidden !important; opacity: 0 !important; transform: translateY(-10px) !important; transition: opacity .3s, transform .3s, visibility .3s !important; }
+    nav.navbar:not(#_):not(#__) .navbar-menu.active { visibility: visible !important; opacity: 1 !important; transform: none !important; }
+
+    nav.navbar:not(#_):not(#__) .navbar-menu > :is(.nav-btn, .nav-link-btn, .special-link) { display: flex !important; flex: 0 0 52px !important; align-items: center !important; justify-content: space-between !important; width: 100% !important; height: 52px !important; min-height: 52px !important; margin: 0 !important; padding: 0 18px !important; background: transparent !important; border: 1px solid transparent !important; border-radius: 12px !important; box-shadow: none !important; font: 500 19px/1 "Playfair Display", Georgia, serif !important; letter-spacing: .02em !important; text-align: left !important; color: #f4efe3 !important; animation: none !important; }
+    nav.navbar:not(#_):not(#__) .navbar-menu.active > :is(.nav-btn, .nav-link-btn, .special-link) { animation: lux-reveal .4s ease var(--lux-d, .2s) backwards !important; }
+    nav.navbar:not(#_):not(#__) .navbar-menu > :is(.nav-btn, .nav-link-btn, .special-link)::after { content: "›" !important; display: block !important; position: static !important; width: auto !important; height: auto !important; background: none !important; box-shadow: none !important; transform: none !important; opacity: .7 !important; font-size: 22px !important; color: #d6b25a !important; }
+    nav.navbar:not(#_):not(#__) .navbar-menu > .special-link { color: #e8c976 !important; }
+    nav.navbar:not(#_):not(#__) .navbar-menu > :is(.nav-btn, .nav-link-btn, .special-link):is(.active, .active-special) { color: #f8e4a8 !important; background: linear-gradient(90deg, rgba(214,178,90,.22), rgba(214,178,90,.05)) !important; border-color: rgba(214,178,90,.4) !important; }
+
+    /* Admin / login card at the bottom */
+    nav.navbar:not(#_):not(#__) .navbar-menu > .mobile-auth { display: flex !important; flex: 0 0 auto !important; flex-direction: row !important; flex-wrap: nowrap !important; align-items: center !important; justify-content: space-between !important; gap: 12px !important; width: 100% !important; margin: 14px 0 0 !important; padding: 14px 16px !important; background: rgba(255,255,255,.04) !important; border: 1px solid rgba(214,178,90,.28) !important; border-radius: 16px !important; }
+    nav.navbar:not(#_):not(#__) .mobile-auth :is(.user-greeting, .premium-user-name) { display: block !important; flex: 1 1 auto !important; width: auto !important; margin: 0 !important; padding: 0 !important; background: none !important; border: 0 !important; box-shadow: none !important; text-align: left !important; opacity: 1 !important; transform: none !important; font: italic 500 17px/1.3 "Playfair Display", Georgia, serif !important; color: #e8c976 !important; }
+    nav.navbar:not(#_):not(#__) .mobile-auth :is(.user-greeting, .premium-user-name)::after { content: none !important; }
+    nav.navbar:not(#_):not(#__) .mobile-auth :is(.admin-btn, .login-btn, .signup-btn) { display: flex !important; align-items: center !important; justify-content: center !important; width: auto !important; min-width: 0 !important; max-width: none !important; height: 42px !important; min-height: 42px !important; margin: 0 !important; padding: 0 22px !important; border: 1px solid rgba(214,178,90,.6) !important; border-radius: 999px !important; font: 600 14px/1 Inter, system-ui, sans-serif !important; }
+    nav.navbar:not(#_):not(#__) .mobile-auth .login-btn { flex: 1 !important; color: #f4efe3 !important; background: none !important; }
+    nav.navbar:not(#_):not(#__) .mobile-auth .signup-btn { flex: 1 !important; color: #15100a !important; background: linear-gradient(135deg, #cfa94f, #f0d98f) !important; }
+    nav.navbar:not(#_):not(#__) .mobile-auth .admin-btn { color: #15100a !important; background: linear-gradient(135deg, #cfa94f, #f0d98f) !important; }
+
+    /* Profile picture: full round, not clipped */
+    nav.navbar:not(#_):not(#__) .mobile-auth :is(.mobile-profile, .cl-userButton-root, .cl-userButtonBox, .cl-userButtonTrigger) { display: flex !important; flex: 0 0 auto !important; align-items: center !important; justify-content: center !important; width: 42px !important; height: 42px !important; min-width: 42px !important; margin: 0 !important; padding: 0 !important; overflow: visible !important; transform: none !important; }
+    nav.navbar:not(#_):not(#__) .mobile-auth :is(.cl-avatarBox, .cl-userButtonAvatarBox) { width: 40px !important; height: 40px !important; min-width: 40px !important; margin: 0 !important; padding: 0 !important; border: 1px solid #d6b25a !important; border-radius: 50% !important; overflow: hidden !important; }
+    nav.navbar:not(#_):not(#__) .mobile-auth img { display: block !important; width: 100% !important; height: 100% !important; min-width: 0 !important; max-width: 100% !important; margin: 0 !important; padding: 0 !important; border: 0 !important; background: none !important; box-shadow: none !important; object-fit: cover !important; }
+  }
+}
