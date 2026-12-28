@@ -16415,3 +16415,123 @@ nav.navbar:not(#_) :focus-visible { outline: 2px solid #f3dc9a !important; outli
         padding: 16px !important;
     }
 }
+/* ARTELLIER FINAL NAVBAR: paste at the very END of global.css.
+   It must stay inside @layer artnav, otherwise your older layered rules win. */
+@layer artnav {
+
+  /* No underlines, side shapes or moving lines, at any screen size */
+  nav.navbar:not(#_):not(#__) :is(.navbar-logo, .logo-link, .navbar-menu, .nav-btn,
+    .nav-link-btn, .special-link, .login-btn, .signup-btn)::before,
+  nav.navbar:not(#_):not(#__) :is(.navbar-logo, .logo-link, .navbar-menu, .nav-btn,
+    .nav-link-btn, .special-link, .login-btn, .signup-btn)::after,
+  nav.navbar:not(#_):not(#__)::before,
+  nav.navbar:not(#_):not(#__)::after {
+    content: none !important;
+    display: none !important;
+  }
+  nav.navbar:not(#_):not(#__) :is(a, button) { text-decoration: none !important; }
+
+  /* Desktop: one clean row */
+  @media (min-width: 901px) {
+    nav.navbar:not(#_):not(#__) {
+      height: 80px !important;
+      background: #070605 !important;
+      border: 0 !important;
+      border-bottom: 1px solid rgba(214,178,90,.35) !important;
+      box-shadow: 0 8px 24px rgba(0,0,0,.25) !important;
+      animation: none !important;
+      translate: none !important;
+    }
+    nav.navbar:not(#_):not(#__) .navbar-container {
+      display: flex !important;
+      flex-wrap: nowrap !important;
+      align-items: center !important;
+      justify-content: space-between !important;
+      width: 100% !important;
+      max-width: 1440px !important;
+      height: 79px !important;
+      min-height: 0 !important;
+      margin: 0 auto !important;
+      padding: 0 clamp(24px, 3vw, 48px) !important;
+      gap: 20px !important;
+    }
+    nav.navbar:not(#_):not(#__) .navbar-logo { flex: none !important; margin: 0 !important; }
+    nav.navbar:not(#_):not(#__) .logo-link {
+      font: 500 clamp(22px, 2.2vw, 28px)/1.2 "Playfair Display", Georgia, serif !important;
+      letter-spacing: .14em !important;
+      white-space: nowrap !important;
+      background: none !important;
+      color: #e3c677 !important;
+      -webkit-text-fill-color: #e3c677 !important;
+      text-shadow: none !important;
+      animation: none !important;
+    }
+    nav.navbar:not(#_):not(#__) .navbar-menu {
+      order: 0 !important;
+      display: flex !important;
+      flex: 1 1 auto !important;
+      flex-wrap: nowrap !important;
+      justify-content: center !important;
+      align-items: center !important;
+      gap: clamp(2px, .8vw, 14px) !important;
+      min-width: 0 !important;
+    }
+    nav.navbar:not(#_):not(#__) .navbar-menu :is(.nav-btn, .nav-link-btn, .special-link) {
+      height: 40px !important;
+      margin: 0 !important;
+      padding: 0 9px !important;
+      background: none !important;
+      border: 0 !important;
+      border-radius: 0 !important;
+      box-shadow: none !important;
+      font: 500 14px/40px Inter, system-ui, sans-serif !important;
+      letter-spacing: .02em !important;
+      color: #e9e4d8 !important;
+      transform: none !important;
+      translate: none !important;
+      animation: none !important;
+      transition: color .2s !important;
+    }
+    nav.navbar:not(#_):not(#__) .navbar-menu .special-link,
+    nav.navbar:not(#_):not(#__) .navbar-menu :is(.nav-btn, .nav-link-btn, .special-link):is(:hover, .active, .active-special) {
+      color: #e3c677 !important;
+    }
+    nav.navbar:not(#_):not(#__) .navbar-menu .mobile-auth { display: none !important; }
+    nav.navbar:not(#_):not(#__) .navbar-auth {
+      display: flex !important;
+      flex: none !important;
+      align-items: center !important;
+      gap: 16px !important;
+      margin: 0 !important;
+      animation: none !important;
+      translate: none !important;
+    }
+    nav.navbar:not(#_):not(#__) :is(.login-btn, .signup-btn, .admin-btn) {
+      height: 40px !important;
+      min-height: 0 !important;
+      font: 600 14px/1 Inter, system-ui, sans-serif !important;
+      border-radius: 4px !important;
+      transform: none !important;
+    }
+    nav.navbar:not(#_):not(#__) .login-btn {
+      padding: 0 4px !important;
+      background: none !important;
+      border: 0 !important;
+      color: #f4efe3 !important;
+    }
+    nav.navbar:not(#_):not(#__) :is(.signup-btn, .admin-btn) {
+      padding: 0 20px !important;
+      background: linear-gradient(135deg, #cfa94f, #f0d98f) !important;
+      border: 0 !important;
+      color: #15100a !important;
+      box-shadow: none !important;
+      transition: filter .2s !important;
+    }
+    nav.navbar:not(#_):not(#__) :is(.signup-btn, .admin-btn):hover { filter: brightness(1.1) !important; }
+  }
+
+  /* Smaller laptops: hide the greeting so everything stays on one row */
+  @media (min-width: 901px) and (max-width: 1200px) {
+    nav.navbar:not(#_):not(#__) :is(.user-greeting, .premium-user-name) { display: none !important; }
+  }
+}
